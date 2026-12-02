@@ -1,0 +1,29 @@
+[2026-08-04T14:59:08Z] watcher started; polling for /workspace/titans_v2.DONE every 60s
+[2026-08-04T15:21:12Z] titans_v2.DONE marker found
+[2026-08-04T15:21:16Z] train_exit=0
+[2026-08-04T15:21:16Z] heartbeat started (pid 368)
+[2026-08-04T15:21:17Z] collecting pod-side checksums (excluding checkpoint-* subdirs)...
+[2026-08-04T15:21:44Z] 16 files to fetch
+[2026-08-04T15:21:44Z] downloading ~6.5GB, this takes a while...
+[2026-08-04T15:58:48Z] scp rc=0
+[2026-08-04T15:58:49Z] VERIFY OK   added_tokens.json
+[2026-08-04T15:58:49Z] VERIFY OK   chat_template.jinja
+[2026-08-04T15:58:50Z] VERIFY OK   config.json
+[2026-08-04T15:58:50Z] VERIFY OK   generation_config.json
+[2026-08-04T15:58:51Z] VERIFY OK   merges.txt
+[2026-08-04T15:59:52Z] VERIFY OK   model-00001-of-00002.safetensors
+[2026-08-04T16:00:23Z] VERIFY OK   model-00002-of-00002.safetensors
+[2026-08-04T16:00:23Z] VERIFY OK   model.safetensors.index.json
+[2026-08-04T16:00:23Z] VERIFY OK   special_tokens_map.json
+[2026-08-04T16:00:24Z] VERIFY OK   tokenizer.json
+[2026-08-04T16:00:24Z] VERIFY OK   tokenizer_config.json
+[2026-08-04T16:00:25Z] VERIFY OK   training_args.bin
+[2026-08-04T16:00:26Z] VERIFY OK   vocab.json
+[2026-08-04T16:00:27Z] VERIFY OK   v2.log
+[2026-08-04T16:00:27Z] VERIFY OK   sweep.log
+[2026-08-04T16:00:28Z] VERIFY OK   titans_v2.DONE
+[2026-08-04T16:00:28Z] RESULT: all checks passed. Data secured at c:<local>/titans_v2_secured_20260804
+[2026-08-04T16:00:29Z] NOTE: checkpoint-5000/10000/15000 intentionally left on the pod volume (persists across stop).
+[2026-08-04T16:00:31Z] stopping pod x9y65f9pxwytqh ...
+[2026-08-04T16:00:32Z] stop response: {"data":{"podStop":{"id":"x9y65f9pxwytqh","desiredStatus":"EXITED"}}}
+[2026-08-04T16:00:32Z] DONE

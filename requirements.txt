@@ -1,0 +1,7 @@
+torch>=2.4
+transformers==4.57.6
+datasets
+accelerate
+pandas
+safetensors
+tensorboard

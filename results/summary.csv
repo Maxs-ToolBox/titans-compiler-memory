@@ -1,0 +1,6 @@
+run_id,date,arm,status,n_rows,exact_n,exact_pct,termination_pct,alive2_correct_n_30s,alive2_correct_pct_30s,alive2_of_decided_pct_30s,alive2_correct_n_30s_300s,alive2_correct_pct_30s_300s,predictions_csv,alive2_csv_30s,alive2_csv_final
+baseline_slurm,2026-05-07,baseline,current,8746,6871,78.56,99.98,5212,59.6,89.1,5378,61.5,,,
+titans_bf16_slurm,2026-07-02,titans,RETRACTED,8746,4158,47.54,99.33,3763,43.0,74.9,3860,44.1,,,
+baseline_fp32,2026-08-03,baseline,current,8746,7280,83.24,99.93,5472,62.6,92.1,,,predictions/baseline_fp32__test__greedy.csv,alive2/baseline_fp32__alive2_30s.csv,
+titans_fp32,2026-08-03,titans,current,8746,7218,82.53,99.95,5465,62.5,91.8,,,predictions/titans_fp32__test__greedy.csv,alive2/titans_fp32__alive2_30s.csv,
+titans_v2,2026-08-04,titans,current,8746,7253,82.93,99.93,5461,62.4,91.7,,,predictions/titans_v2__test__greedy.csv,alive2/titans_v2__alive2_30s.csv,

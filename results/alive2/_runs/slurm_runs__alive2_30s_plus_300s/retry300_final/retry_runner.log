@@ -1,0 +1,5 @@
+START 2026-08-01T22:03:50Z  TIMEOUT_S=300 WALL_TIMEOUT_S=1200
+FINISHED data/baseline_retry.csv -> out/retry300_baseline.csv
+BASELINE_DONE 2026-08-02T07:13:43Z
+FINISHED data/titans_retry.csv -> out/retry300_titans.csv
+TITANS_DONE 2026-08-02T15:32:30Z

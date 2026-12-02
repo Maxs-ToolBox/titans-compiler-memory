@@ -1,0 +1,10 @@
+# data and model artefacts are not redistributed
+/data/
+*.safetensors
+*.bin
+/code/eval/
+/code/*_fp32/
+/code/*_v2/
+__pycache__/
+*.pyc
+.DS_Store

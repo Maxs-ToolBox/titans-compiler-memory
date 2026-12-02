@@ -1,0 +1,2630 @@
+=== Tue Aug  4 16:05:23 UTC 2026 TITANS v2 FULL INFERENCE START ===
+[guard] modeling_titans OK: /workspace/rerun/modeling_titans.py
+[guard]   lr_gate/decay_gate init = (-2.0, -2.0) -- the training file
+Hashing dataset and checkpoint ...
+
+[comparability] fingerprint = 9617427e010e5177
+[comparability] BOTH arms must print this same value.
+[comparability] manifest -> /workspace/eval_v2/titans_clean_test_outputs.manifest.json
+
+Device: cuda
+Loading base model: Qwen/Qwen2.5-1.5B (torch.bfloat16, attn=sdpa)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Titans memory (neural) injected into 28 layers
+  New parameters : 88,270,420
+  Total parameters: 1,631,984,724
+Loading fine-tuned weights from: /workspace/titans_v2
+  checkpoint has 730 tensors; model has 731
+[guard] checkpoint carries 392 memory tensors; all matched.
+[guard] tensor                               init   max|drift|  verdict
+[guard] self_attn.memory.lr_gate.bias        -2.0    1.172e-01  ok
+[guard] self_attn.memory.decay_gate.bias     -2.0    7.031e-02  ok
+[guard] self_attn.q_norm.weight               1.0    1.406e-01  ok
+[guard] self_attn.k_norm.weight               1.0    1.211e-01  ok
+[guard] memory tensors loaded and non-default -- inject-then-load confirmed.
+
+=== titans: /workspace/data/clean_test.csv -> /workspace/eval_v2/titans_clean_test_outputs.csv ===
+[titans] rows 0-32/8746 OK (9.8s)
+  gen tokens/row: [216, 217, 213, 207, 221, 224, 224, 223, 221, 209, 228, 229, 228, 228, 229, 230, 221, 217, 232, 210, 232, 232, 219, 233, 212, 209, 212, 211, 218, 229, 230, 237]  commits=0
+  [id 11438] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local i64 @bit04() #0 {
+  ret i64 16
+}
+
+attributes #0 = { nounwind uwtable "frame-pointer
+  ... [+180 more chars]
+[titans] rows 32-64/8746 OK (11.0s)
+  gen tokens/row: [235, 218, 235, 223, 242, 224, 219, 244, 252, 249, 228, 251, 228, 228, 218, 241, 253, 257, 257, 247, 242, 276, 257, 240, 221, 243, 243, 238, 245, 245, 230, 247]  commits=0
+  [id 22461] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.1 = external hidden unnamed_addr constant [14 x i8], align 1
+
+; Function Attrs: nounwind uwtable
+define dso_local ptr @BF_options
+  ... [+258 more chars]
+[titans] rows 64-96/8746 OK (12.0s)
+  gen tokens/row: [247, 240, 238, 248, 249, 249, 248, 277, 249, 287, 283, 279, 241, 273, 257, 256, 223, 223, 223, 244, 231, 234, 300, 301, 249, 250, 304, 260, 281, 281, 272, 260]  commits=0
+  [id 8360] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local i32 @lshiftrt_si_8(i32 noundef %v1) #0 {
+  %v2 = lshr i32 %v1, 8
+  ret i32 %v2
+}
+
+a
+  ... [+228 more chars]
+[titans] rows 96-128/8746 OK (12.4s)
+  gen tokens/row: [259, 260, 259, 260, 261, 262, 234, 300, 243, 251, 263, 247, 247, 289, 249, 301, 297, 230, 222, 223, 291, 290, 251, 279, 314, 231, 260, 251, 270, 248, 253, 245]  commits=0
+  [id 14802] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local i32 @test1(i32 noundef %v1) #0 {
+  %v2 = icmp eq i32 %v1, 20
+  %v3 = zext i1 %v2 to
+  ... [+251 more chars]
+[titans] rows 128-160/8746 OK (12.8s)
+  gen tokens/row: [286, 257, 280, 280, 324, 281, 261, 260, 258, 262, 281, 283, 313, 288, 281, 285, 286, 242, 242, 242, 287, 268, 294, 288, 269, 269, 290, 290, 298, 270, 285, 287]  commits=0
+  [id 12571] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@sum = external dso_local global i32, align 4
+
+; Function Attrs: nounwind uwtable
+define dso_local void @g(i32 noundef %v1) #0 {
+  %v2 
+  ... [+337 more chars]
+[titans] rows 160-192/8746 OK (12.8s)
+  gen tokens/row: [292, 293, 288, 242, 295, 288, 293, 292, 293, 259, 293, 289, 297, 297, 297, 297, 297, 297, 291, 283, 300, 295, 299, 264, 301, 305, 266, 323, 301, 273, 302, 305]  commits=0
+  [id 65969] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @unmix24.extracted.8(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, ptr %v
+  ... [+465 more chars]
+[titans] rows 192-224/8746 OK (13.9s)
+  gen tokens/row: [308, 305, 247, 304, 311, 286, 294, 301, 271, 313, 351, 245, 271, 271, 260, 245, 263, 300, 315, 322, 321, 327, 319, 319, 267, 304, 314, 321, 311, 321, 321, 316]  commits=0
+  [id 37589] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @make_sintbl.extracted.12(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, p
+  ... [+497 more chars]
+[titans] rows 224-256/8746 OK (13.3s)
+  gen tokens/row: [314, 319, 265, 283, 320, 320, 321, 323, 315, 317, 320, 304, 319, 319, 316, 320, 323, 316, 327, 316, 304, 317, 319, 329, 319, 326, 334, 318, 263, 319, 322, 321]  commits=0
+  [id 90744] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @cb1_dsharp.extracted.19(ptr %v1, ptr %v2, ptr %v3, ptr %.out) #0 {
+newF
+  ... [+524 more chars]
+[titans] rows 256-288/8746 OK (13.0s)
+  gen tokens/row: [322, 323, 321, 326, 324, 324, 319, 318, 322, 323, 325, 324, 330, 326, 326, 311, 271, 325, 326, 320, 321, 271, 326, 330, 321, 325, 324, 324, 307, 323, 320, 323]  commits=0
+  [id 43499] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @gs_setscreen.extracted.13(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %.out
+  ... [+535 more chars]
+[titans] rows 288-320/8746 OK (14.9s)
+  gen tokens/row: [327, 302, 325, 326, 326, 322, 253, 327, 325, 329, 323, 337, 324, 327, 361, 317, 326, 327, 328, 326, 326, 329, 338, 328, 324, 332, 324, 328, 332, 327, 374, 333]  commits=0
+  [id 60423] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @cli_scandir.extracted.2(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, pt
+  ... [+542 more chars]
+[titans] rows 320-352/8746 OK (14.5s)
+  gen tokens/row: [265, 324, 331, 327, 332, 333, 331, 364, 325, 342, 332, 330, 335, 323, 327, 324, 339, 323, 343, 331, 345, 332, 332, 349, 333, 327, 333, 331, 336, 329, 336, 336]  commits=0
+  [id 14144] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: inlinehint nounwind uwtable
+define hidden void @clause_SetFromClauseDeletion(ptr noundef %v1) #0 {
+  %v2 = getelement
+  ... [+323 more chars]
+[titans] rows 352-384/8746 OK (14.1s)
+  gen tokens/row: [329, 330, 346, 331, 266, 320, 336, 338, 337, 286, 347, 298, 344, 330, 336, 339, 341, 332, 289, 346, 337, 344, 344, 323, 353, 333, 318, 332, 335, 338, 266, 348]  commits=0
+  [id 55987] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @iconv_open_cached.extracted.85(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr 
+  ... [+558 more chars]
+[titans] rows 384-416/8746 OK (14.6s)
+  gen tokens/row: [341, 340, 348, 342, 338, 339, 353, 345, 343, 267, 357, 346, 345, 344, 340, 342, 345, 272, 348, 348, 346, 367, 341, 243, 349, 340, 344, 360, 351, 337, 359, 346]  commits=0
+  [id 48389] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @scan_int.extracted.73(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, ptr 
+  ... [+567 more chars]
+[titans] rows 416-448/8746 OK (14.9s)
+  gen tokens/row: [354, 358, 343, 351, 357, 346, 355, 362, 350, 326, 355, 353, 346, 323, 347, 361, 357, 353, 321, 314, 360, 364, 361, 297, 341, 297, 298, 240, 372, 307, 353, 332]  commits=0
+  [id 38240] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@nPinLocs = external global i32, align 4
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @findLoc.extracted.19(ptr %v1)
+  ... [+585 more chars]
+[titans] rows 448-480/8746 OK (15.8s)
+  gen tokens/row: [371, 357, 362, 363, 307, 362, 358, 354, 361, 313, 355, 303, 366, 353, 340, 234, 277, 368, 333, 364, 369, 369, 358, 373, 372, 373, 369, 354, 307, 364, 337, 351]  commits=0
+  [id 13843] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.anon.1 = type { i32 }
+
+@d = external dso_local global %struct.anon.1, align 4
+
+; Function Attrs: nounwind uwtable
+define dso_lo
+  ... [+472 more chars]
+[titans] rows 480-512/8746 OK (16.0s)
+  gen tokens/row: [322, 274, 356, 368, 368, 338, 334, 369, 369, 373, 369, 344, 344, 340, 333, 364, 364, 333, 331, 333, 315, 368, 356, 368, 300, 341, 340, 341, 271, 394, 336, 331]  commits=0
+  [id 13804] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.anon.1 = type { i32 }
+
+@d = external dso_local global %struct.anon.1, align 4
+
+; Function Attrs: nounwind uwtable
+define dso_lo
+  ... [+400 more chars]
+[titans] rows 512-544/8746 OK (16.3s)
+  gen tokens/row: [333, 349, 360, 346, 346, 340, 304, 340, 364, 329, 334, 370, 331, 376, 323, 332, 372, 372, 337, 400, 375, 271, 338, 330, 379, 345, 353, 337, 368, 376, 376, 345]  commits=0
+  [id 50850] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @free_pool.extracted.6.extracted(ptr %v1) #0 {
+newFuncRoot:
+  br label %b1
+  ... [+626 more chars]
+[titans] rows 544-576/8746 OK (16.3s)
+  gen tokens/row: [333, 404, 375, 370, 382, 290, 332, 367, 374, 364, 365, 337, 371, 368, 372, 333, 381, 319, 373, 373, 380, 382, 335, 372, 371, 368, 322, 370, 333, 341, 377, 323]  commits=0
+  [id 73007] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @RotateObjectOverwrite.extracted.extracted(ptr %v1) #0 {
+newFuncRoot:
+  br
+  ... [+636 more chars]
+[titans] rows 576-608/8746 OK (16.0s)
+  gen tokens/row: [400, 383, 347, 366, 384, 375, 356, 366, 357, 390, 371, 350, 301, 383, 378, 391, 375, 388, 353, 352, 281, 323, 246, 363, 309, 391, 364, 364, 320, 354, 367, 363]  commits=0
+  [id 48384] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @scan_int.extracted.68(ptr %v1, ptr %v2, ptr %v3) #0 {
+newFuncRoot:
+  br
+  ... [+640 more chars]
+[titans] rows 608-640/8746 OK (16.4s)
+  gen tokens/row: [352, 371, 375, 404, 406, 363, 361, 359, 359, 337, 363, 409, 357, 340, 389, 399, 331, 359, 304, 383, 383, 348, 400, 349, 358, 326, 359, 381, 362, 374, 410, 303]  commits=0
+  [id 119828] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @PDFPage_EvalExpr.extracted.80(ptr %v1) #0 {
+newFuncRoot:
+  br label %b1
+
+
+  ... [+630 more chars]
+[titans] rows 640-672/8746 OK (16.7s)
+  gen tokens/row: [395, 403, 404, 345, 315, 371, 373, 373, 366, 373, 361, 371, 377, 358, 359, 376, 278, 382, 376, 319, 364, 387, 375, 374, 380, 345, 409, 354, 397, 374, 385, 373]  commits=0
+  [id 39797] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @minimax_player_ab2.extracted.34(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr
+  ... [+669 more chars]
+[titans] rows 672-704/8746 OK (16.9s)
+  gen tokens/row: [419, 374, 319, 375, 367, 377, 323, 348, 348, 353, 377, 373, 376, 370, 361, 371, 417, 413, 357, 391, 331, 394, 391, 364, 374, 370, 405, 398, 413, 347, 359, 335]  commits=0
+  [id 10223] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local i32 @f(i32 noundef %v1) #0 {
+codeRepl:
+  %v2 = alloca i32, align 4
+  %v3 = alloca i
+  ... [+699 more chars]
+[titans] rows 704-736/8746 OK (17.0s)
+  gen tokens/row: [359, 335, 354, 377, 380, 363, 369, 359, 364, 415, 414, 364, 364, 368, 349, 365, 350, 403, 418, 361, 364, 367, 365, 362, 422, 284, 374, 409, 340, 367, 340, 340]  commits=0
+  [id 109055] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @empty_buffer.extracted.10(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br labe
+  ... [+695 more chars]
+[titans] rows 736-768/8746 OK (17.6s)
+  gen tokens/row: [370, 361, 342, 342, 342, 361, 340, 375, 404, 359, 341, 342, 337, 391, 415, 341, 350, 341, 436, 408, 412, 352, 424, 273, 370, 372, 374, 370, 418, 405, 413, 363]  commits=0
+  [id 106339] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @chk_aff.extracted.3(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br label %b1
+
+b
+  ... [+711 more chars]
+[titans] rows 768-800/8746 OK (18.6s)
+  gen tokens/row: [371, 376, 410, 370, 380, 373, 402, 359, 417, 401, 402, 458, 373, 419, 370, 422, 373, 371, 413, 379, 420, 369, 387, 343, 399, 349, 380, 447, 372, 385, 408, 312]  commits=0
+  [id 17697] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @doo.extracted.1(ptr %v1, ptr %.out, ptr %.out1) #0 {
+newFuncRoot:
+  br 
+  ... [+632 more chars]
+[titans] rows 800-832/8746 OK (18.1s)
+  gen tokens/row: [320, 372, 427, 450, 392, 373, 374, 399, 391, 428, 367, 418, 433, 305, 376, 305, 430, 429, 412, 326, 362, 331, 377, 386, 387, 355, 385, 364, 446, 395, 406, 337]  commits=0
+  [id 78787] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: inlinehint nounwind uwtable
+define hidden ptr @part_SetStamp(ptr noundef %v1, i32 noundef %v2, i32 noundef %v3) #0 {
+
+  ... [+400 more chars]
+[titans] rows 832-864/8746 OK (18.2s)
+  gen tokens/row: [405, 400, 389, 375, 391, 396, 356, 380, 365, 344, 351, 389, 345, 408, 393, 424, 383, 392, 395, 377, 372, 375, 392, 454, 388, 339, 416, 396, 388, 364, 379, 360]  commits=0
+  [id 70114] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @score_calc4.extracted.28(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, p
+  ... [+706 more chars]
+[titans] rows 864-896/8746 OK (17.8s)
+  gen tokens/row: [386, 360, 386, 427, 361, 394, 386, 361, 427, 341, 397, 387, 389, 426, 408, 385, 390, 356, 410, 441, 413, 368, 436, 440, 409, 386, 418, 355, 404, 350, 399, 391]  commits=0
+  [id 54429] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @resolve_conflict.extracted.439(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br
+  ... [+653 more chars]
+[titans] rows 896-928/8746 OK (26.6s)
+  gen tokens/row: [399, 404, 406, 383, 322, 322, 448, 440, 430, 408, 378, 383, 380, 435, 646, 405, 646, 365, 441, 390, 468, 381, 377, 441, 441, 360, 441, 381, 441, 460, 372, 406]  commits=1
+  [id 13513] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.anon.1 = type { i64, i32 }
+
+@d = external dso_local global %struct.anon.1, align 8
+
+; Function Attrs: nounwind uwtable
+define d
+  ... [+552 more chars]
+[titans] rows 928-960/8746 OK (18.6s)
+  gen tokens/row: [429, 404, 455, 366, 367, 390, 457, 370, 457, 350, 392, 366, 373, 371, 390, 410, 407, 432, 395, 281, 396, 416, 404, 448, 460, 417, 391, 417, 419, 410, 448, 453]  commits=0
+  [id 82431] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@o = external dso_local global i8, align 1
+@d = external dso_local global i16, align 2
+
+; Function Attrs: noinline nounwind uwtable
+def
+  ... [+782 more chars]
+[titans] rows 960-992/8746 OK (19.1s)
+  gen tokens/row: [347, 410, 334, 444, 399, 378, 441, 418, 469, 392, 353, 444, 450, 383, 425, 432, 334, 464, 466, 394, 384, 264, 343, 384, 369, 344, 384, 456, 443, 362, 429, 429]  commits=0
+  [id 44492] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @add_y_line.extracted.31(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br label 
+  ... [+588 more chars]
+[titans] rows 992-1024/8746 OK (19.3s)
+  gen tokens/row: [471, 367, 356, 449, 390, 400, 439, 263, 370, 464, 340, 388, 401, 434, 340, 384, 342, 401, 413, 419, 434, 385, 342, 457, 422, 399, 417, 415, 433, 451, 369, 466]  commits=1
+  [id 17277] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @buggy.extracted.1(i1 %.reload, ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr 
+  ... [+801 more chars]
+[titans] rows 1024-1056/8746 OK (19.6s)
+  gen tokens/row: [475, 478, 463, 435, 464, 461, 412, 372, 418, 408, 411, 397, 412, 441, 416, 383, 412, 455, 356, 423, 353, 455, 357, 411, 420, 394, 425, 437, 469, 358, 426, 346]  commits=1
+  [id 20737] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local void @test_isunordered(fp128 noundef %v1, fp128 noundef %v2, i32 noundef %v3) #0 {
+
+  ... [+837 more chars]
+[titans] rows 1056-1088/8746 OK (19.7s)
+  gen tokens/row: [381, 403, 340, 409, 390, 376, 359, 445, 401, 382, 387, 401, 413, 401, 486, 402, 388, 401, 401, 388, 402, 383, 380, 401, 402, 402, 402, 416, 383, 431, 401, 401]  commits=1
+  [id 87717] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @routenet.extracted.4.extracted(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br l
+  ... [+691 more chars]
+[titans] rows 1088-1120/8746 OK (19.6s)
+  gen tokens/row: [383, 378, 403, 406, 351, 402, 481, 344, 423, 391, 391, 373, 428, 420, 442, 282, 401, 402, 479, 402, 464, 398, 465, 409, 415, 417, 373, 430, 373, 413, 430, 375]  commits=1
+  [id 70922] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @gunreduce.extracted.27.extracted(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br
+  ... [+701 more chars]
+[titans] rows 1120-1152/8746 OK (20.8s)
+  gen tokens/row: [481, 391, 400, 375, 415, 486, 451, 351, 401, 514, 427, 465, 454, 438, 415, 429, 427, 466, 426, 440, 459, 395, 499, 395, 390, 382, 385, 427, 439, 474, 428, 450]  commits=1
+  [id 109522] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @levrun_linfo_c2x2.extracted.15(ptr %v1, ptr %v2, ptr %v3, ptr %v4) #0 {
+  ... [+791 more chars]
+[titans] rows 1152-1184/8746 OK (21.6s)
+  gen tokens/row: [339, 498, 431, 532, 405, 410, 486, 393, 458, 461, 433, 442, 434, 431, 449, 441, 441, 450, 484, 480, 379, 407, 391, 418, 494, 405, 455, 347, 449, 365, 372, 411]  commits=1
+  [id 90692] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: inlinehint nounwind uwtable
+define hidden void @sharing_SetConsttableEntry(ptr noundef %v1, i32 noundef %v2, ptr noun
+  ... [+460 more chars]
+[titans] rows 1184-1216/8746 OK (21.0s)
+  gen tokens/row: [433, 325, 416, 485, 415, 441, 455, 455, 447, 516, 503, 407, 430, 424, 450, 461, 434, 458, 441, 347, 423, 448, 459, 425, 390, 468, 468, 417, 509, 474, 454, 405]  commits=1
+  [id 54187] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.s_options = type { i32, ptr, ptr, ptr }
+
+@op = external hidden global ptr, align 8
+
+; Function Attrs: noinline nounwind uwtable
+  ... [+799 more chars]
+[titans] rows 1216-1248/8746 OK (20.8s)
+  gen tokens/row: [368, 513, 374, 431, 461, 431, 441, 327, 459, 452, 404, 468, 438, 439, 506, 404, 453, 470, 332, 343, 459, 361, 464, 453, 459, 480, 480, 464, 500, 480, 480, 453]  commits=1
+  [id 42651] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @gimpel_reduce.extracted.4(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br labe
+  ... [+625 more chars]
+[titans] rows 1248-1280/8746 OK (22.1s)
+  gen tokens/row: [468, 383, 460, 425, 465, 465, 391, 369, 460, 484, 453, 497, 444, 491, 460, 481, 477, 503, 407, 458, 364, 433, 488, 544, 529, 364, 371, 372, 428, 443, 517, 371]  commits=1
+  [id 70183] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@searchAnchors.threshold = external hidden global double, align 8
+@divThreshold = external global i32, align 4
+@divWinSize = external g
+  ... [+889 more chars]
+[titans] rows 1280-1312/8746 OK (22.0s)
+  gen tokens/row: [479, 462, 401, 410, 479, 448, 483, 348, 435, 429, 451, 455, 458, 495, 437, 484, 400, 452, 536, 511, 475, 534, 462, 381, 367, 361, 480, 405, 400, 352, 402, 410]  commits=1
+  [id 1678] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: mustprogress noinline nounwind uwtable
+define hidden void @_Z13GetBERIntegeriPhPi.extracted.17(ptr %.reload17, ptr %v
+  ... [+846 more chars]
+[titans] rows 1312-1344/8746 OK (21.6s)
+  gen tokens/row: [446, 409, 412, 417, 441, 501, 351, 444, 439, 480, 361, 454, 440, 474, 423, 379, 391, 390, 413, 374, 491, 419, 475, 412, 462, 510, 507, 469, 388, 489, 417, 441]  commits=1
+  [id 20542] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local i32 @foo(i32 noundef) #0
+
+; Function Attrs: nounwind uwtable
+define dso_local i32 
+  ... [+856 more chars]
+[titans] rows 1344-1376/8746 OK (22.3s)
+  gen tokens/row: [477, 447, 461, 455, 419, 372, 443, 470, 516, 394, 521, 377, 476, 460, 465, 468, 434, 459, 392, 495, 412, 396, 385, 545, 393, 434, 453, 458, 475, 468, 507, 483]  commits=1
+  [id 29578] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@nvars = external global i32, align 4
+@firsts = external hidden global ptr, align 8
+
+declare void @RTC(ptr noundef, i32 noundef) #0
+
+; 
+  ... [+956 more chars]
+[titans] rows 1376-1408/8746 OK (23.3s)
+  gen tokens/row: [501, 379, 372, 452, 399, 486, 429, 513, 482, 481, 470, 566, 383, 466, 487, 436, 456, 439, 467, 483, 469, 462, 460, 472, 509, 561, 390, 370, 491, 506, 478, 387]  commits=1
+  [id 120298] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str = external hidden unnamed_addr constant [20 x i8], align 1
+@no_fpos = external global ptr, align 8
+@.str.22 = external hidden unn
+  ... [+920 more chars]
+[titans] rows 1408-1440/8746 OK (24.1s)
+  gen tokens/row: [387, 391, 388, 478, 492, 426, 371, 472, 427, 494, 550, 502, 520, 399, 442, 347, 329, 522, 584, 416, 522, 344, 495, 499, 512, 496, 509, 479, 478, 372, 521, 516]  commits=1
+  [id 83322] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: inlinehint noinline nounwind uwtable
+define hidden void @memory_Free.extracted.45(ptr %v1) #0 {
+newFuncRoot:
+  br lab
+  ... [+690 more chars]
+[titans] rows 1440-1472/8746 OK (22.7s)
+  gen tokens/row: [512, 465, 418, 351, 369, 413, 482, 553, 467, 508, 424, 496, 481, 476, 491, 483, 488, 474, 488, 496, 493, 520, 492, 504, 351, 403, 499, 487, 412, 455, 517, 467]  commits=1
+  [id 93285] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@bashnum = external hidden global ptr, align 8
+
+; Function Attrs: nounwind uwtable
+declare dso_local void @init_storage_a1(i64 noundef)
+  ... [+1,006 more chars]
+[titans] rows 1472-1504/8746 OK (22.0s)
+  gen tokens/row: [503, 477, 489, 363, 513, 536, 501, 395, 454, 519, 491, 464, 477, 384, 513, 486, 490, 418, 511, 410, 426, 459, 513, 461, 374, 374, 514, 536, 456, 466, 496, 375]  commits=1
+  [id 47692] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @ReadFasta34m10_scoreonly.extracted.61.extracted(ptr %v1, ptr %v2, ptr %v3
+  ... [+973 more chars]
+[titans] rows 1504-1536/8746 OK (26.9s)
+  gen tokens/row: [483, 416, 376, 505, 456, 513, 499, 403, 530, 487, 575, 555, 516, 459, 647, 465, 529, 514, 393, 503, 443, 522, 514, 502, 487, 496, 521, 439, 543, 542, 506, 577]  commits=1
+  [id 82987] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@a = external dso_local global i64, align 8
+@b = external dso_local global i32, align 4
+
+; Function Attrs: nounwind uwtable
+define dso_
+  ... [+820 more chars]
+[titans] rows 1536-1568/8746 OK (25.6s)
+  gen tokens/row: [613, 562, 518, 425, 460, 460, 505, 567, 460, 549, 398, 457, 410, 477, 479, 381, 450, 532, 500, 496, 487, 545, 548, 515, 509, 509, 497, 509, 477, 518, 422, 478]  commits=1
+  [id 10011] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @f13.extracted(i32 %v1, ptr %v2, i32 %v3, ptr %v4, i32 %v5, ptr %v6, i32
+  ... [+999 more chars]
+[titans] rows 1568-1600/8746 OK (24.7s)
+  gen tokens/row: [502, 511, 499, 448, 471, 535, 499, 420, 494, 506, 501, 498, 583, 549, 470, 492, 508, 549, 481, 494, 583, 443, 534, 511, 452, 590, 453, 483, 521, 525, 484, 492]  commits=1
+  [id 23076] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind
+declare double @sqrt(double noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @snr
+  ... [+1,008 more chars]
+[titans] rows 1600-1632/8746 OK (23.0s)
+  gen tokens/row: [489, 417, 351, 559, 498, 520, 483, 439, 451, 515, 538, 382, 524, 508, 432, 507, 461, 352, 520, 505, 554, 522, 478, 454, 502, 444, 550, 473, 510, 496, 429, 455]  commits=1
+  [id 10824] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @cli_bm_addpatt.extracted.9(ptr %v1, ptr %v2, ptr %v3) #0 {
+newFuncRoot:
+ 
+  ... [+899 more chars]
+[titans] rows 1632-1664/8746 OK (22.8s)
+  gen tokens/row: [391, 425, 469, 524, 511, 508, 468, 467, 447, 531, 477, 485, 518, 470, 367, 482, 382, 483, 480, 465, 452, 421, 540, 478, 507, 484, 366, 549, 538, 533, 471, 493]  commits=1
+  [id 23675] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @writeMB_skip_flagInfo_CABAC.extracted.17(ptr %v1, ptr %v2) #0 {
+newFunc
+  ... [+660 more chars]
+[titans] rows 1664-1696/8746 OK (24.9s)
+  gen tokens/row: [517, 517, 518, 551, 495, 467, 488, 518, 508, 541, 435, 327, 443, 552, 567, 420, 508, 499, 476, 489, 512, 600, 450, 524, 570, 470, 495, 551, 446, 459, 495, 478]  commits=1
+  [id 108114] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @merge.extracted.22(ptr %v1, ptr %v2, ptr %v3, ptr %v4) #0 {
+newFuncRoot
+  ... [+927 more chars]
+[titans] rows 1696-1728/8746 OK (25.5s)
+  gen tokens/row: [516, 416, 514, 547, 518, 500, 555, 488, 478, 509, 476, 510, 538, 574, 512, 530, 611, 521, 456, 538, 544, 557, 552, 529, 493, 525, 479, 562, 583, 468, 556, 533]  commits=1
+  [id 93729] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,079 more chars]
+[titans] rows 1728-1760/8746 OK (25.5s)
+  gen tokens/row: [523, 540, 522, 470, 537, 452, 467, 579, 483, 481, 514, 531, 558, 521, 447, 379, 534, 612, 496, 379, 519, 457, 476, 414, 486, 492, 522, 545, 354, 586, 525, 530]  commits=1
+  [id 57674] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local void @lzmaInit(ptr noundef %v1) #0 {
+codeRepl:
+  %v2 = alloca ptr, align 8
+  %v3 = 
+  ... [+1,080 more chars]
+[titans] rows 1760-1792/8746 OK (25.4s)
+  gen tokens/row: [530, 487, 435, 597, 542, 489, 460, 493, 497, 488, 511, 521, 574, 492, 613, 528, 473, 508, 549, 400, 557, 532, 541, 604, 563, 557, 557, 456, 494, 484, 481, 447]  commits=1
+  [id 89573] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @setp_equal.extracted.extracted(ptr %v1, ptr %v2, ptr %v3) #0 {
+newFuncRoo
+  ... [+1,030 more chars]
+[titans] rows 1792-1824/8746 OK (25.7s)
+  gen tokens/row: [513, 508, 464, 548, 575, 500, 550, 550, 485, 456, 494, 507, 501, 580, 390, 455, 491, 558, 492, 571, 593, 471, 595, 622, 600, 546, 475, 496, 499, 552, 551, 531]  commits=1
+  [id 73564] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @_packetout.extracted.1267(ptr %v1, ptr %v2, ptr %v3) #0 {
+newFuncRoot:
+
+  ... [+882 more chars]
+[titans] rows 1824-1856/8746 OK (31.3s)
+  gen tokens/row: [514, 743, 564, 549, 534, 515, 520, 499, 504, 516, 511, 524, 439, 528, 466, 495, 572, 531, 565, 379, 495, 540, 379, 519, 561, 520, 534, 550, 501, 561, 484, 547]  commits=1
+  [id 81119] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define dso_local nofpclass(nan inf) double @double_max2(double noundef nofpclass(nan inf) %
+  ... [+1,005 more chars]
+[titans] rows 1856-1888/8746 OK (25.9s)
+  gen tokens/row: [472, 471, 539, 548, 596, 574, 621, 483, 502, 529, 556, 387, 484, 505, 542, 541, 567, 373, 446, 509, 348, 508, 490, 486, 523, 547, 569, 528, 569, 467, 513, 541]  commits=1
+  [id 62440] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare hidden i32 @luaZ_fill(ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @luaX_setinput.extracted.
+  ... [+923 more chars]
+[titans] rows 1888-1920/8746 OK (25.3s)
+  gen tokens/row: [566, 568, 599, 491, 463, 518, 603, 519, 558, 475, 526, 576, 526, 488, 497, 601, 570, 528, 498, 386, 504, 472, 599, 577, 445, 565, 551, 571, 539, 541, 591, 484]  commits=1
+  [id 68142] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@wp_offset = external dso_local global ptr, align 8
+@offset_luma = external global i32, align 4
+
+; Function Attrs: noinline nounwind uw
+  ... [+1,046 more chars]
+[titans] rows 1920-1952/8746 OK (26.0s)
+  gen tokens/row: [460, 623, 582, 480, 552, 470, 411, 567, 500, 454, 539, 553, 567, 543, 537, 465, 582, 500, 582, 508, 541, 518, 517, 601, 561, 475, 537, 541, 581, 596, 527, 525]  commits=1
+  [id 96560] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @flattenSubquery.extracted.3049(i1 %.ce.reload, ptr %v1, ptr %v2) #0 {
+new
+  ... [+875 more chars]
+[titans] rows 1952-1984/8746 OK (27.1s)
+  gen tokens/row: [567, 497, 582, 386, 463, 502, 643, 494, 511, 492, 547, 566, 584, 519, 484, 500, 519, 559, 486, 559, 455, 555, 547, 561, 583, 540, 607, 519, 505, 479, 458, 347]  commits=1
+  [id 18801] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.V = type { i16, i16 }
+
+@sV = external dso_local global %struct.V, align 1
+
+; Function Attrs: noinline nounwind uwtable
+define h
+  ... [+1,067 more chars]
+[titans] rows 1984-2016/8746 OK (27.0s)
+  gen tokens/row: [439, 519, 359, 536, 520, 626, 578, 507, 521, 583, 592, 612, 503, 643, 503, 559, 552, 545, 536, 581, 518, 514, 529, 511, 531, 611, 606, 533, 614, 572, 462, 358]  commits=1
+  [id 44502] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @add_y_list.extracted.14(ptr %v1, ptr %v2, ptr %v3, ptr %.out) #0 {
+newF
+  ... [+768 more chars]
+[titans] rows 2016-2048/8746 OK (27.9s)
+  gen tokens/row: [537, 536, 570, 348, 550, 406, 582, 551, 580, 491, 592, 512, 436, 434, 542, 490, 568, 665, 555, 562, 549, 509, 571, 512, 569, 481, 422, 533, 533, 552, 525, 617]  commits=1
+  [id 92296] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,172 more chars]
+[titans] rows 2048-2080/8746 OK (24.9s)
+  gen tokens/row: [460, 542, 491, 575, 497, 510, 562, 520, 370, 570, 525, 531, 568, 543, 500, 549, 371, 371, 371, 580, 530, 461, 552, 533, 459, 526, 579, 494, 372, 427, 537, 591]  commits=1
+  [id 41277] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden void @DeclareStateType(ptr noundef, ptr noundef) #0
+
+; Function Attrs: noinline nounw
+  ... [+941 more chars]
+[titans] rows 2080-2112/8746 OK (25.1s)
+  gen tokens/row: [485, 565, 606, 568, 372, 571, 562, 606, 533, 544, 372, 564, 483, 554, 547, 503, 591, 570, 544, 570, 604, 559, 372, 571, 515, 571, 577, 537, 529, 597, 578, 556]  commits=1
+  [id 112352] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @Manifest.extracted.190(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br label %b1
+  ... [+1,023 more chars]
+[titans] rows 2112-2144/8746 OK (26.9s)
+  gen tokens/row: [639, 577, 521, 470, 639, 571, 488, 522, 647, 537, 518, 579, 558, 585, 561, 562, 526, 562, 540, 514, 547, 469, 485, 596, 484, 542, 577, 571, 571, 566, 536, 572]  commits=1
+  [id 39768] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@DEPTH = external dso_local global i32, align 4
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @minimax_comp_ab.extracte
+  ... [+1,158 more chars]
+[titans] rows 2144-2176/8746 OK (26.8s)
+  gen tokens/row: [595, 595, 524, 527, 562, 556, 636, 540, 447, 614, 569, 522, 529, 495, 556, 391, 639, 580, 434, 535, 569, 518, 574, 356, 575, 563, 613, 512, 615, 522, 548, 442]  commits=1
+  [id 18569] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.J = type { i16, i16 }
+
+@sJ = external dso_local global %struct.J, align 1
+
+; Function Attrs: nounwind uwtable
+declare dso_local
+  ... [+1,148 more chars]
+[titans] rows 2176-2208/8746 OK (27.2s)
+  gen tokens/row: [398, 412, 565, 644, 596, 501, 500, 592, 542, 607, 455, 512, 648, 558, 548, 532, 566, 578, 535, 577, 502, 502, 468, 510, 576, 469, 536, 607, 435, 537, 503, 570]  commits=1
+  [id 99836] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @sqlite3PagerLookup.extracted.1634(ptr %v1) #0 {
+newFuncRoot:
+  br label %
+  ... [+775 more chars]
+[titans] rows 2208-2240/8746 OK (28.5s)
+  gen tokens/row: [629, 621, 542, 502, 566, 547, 558, 532, 639, 569, 577, 596, 583, 491, 448, 566, 577, 615, 505, 615, 548, 417, 388, 552, 558, 572, 505, 494, 619, 619, 537, 544]  commits=1
+  [id 68095] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@img_width = external global i16, align 2
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @FullPelBlockMotionBiPred.extra
+  ... [+1,169 more chars]
+[titans] rows 2240-2272/8746 OK (26.0s)
+  gen tokens/row: [537, 575, 573, 537, 509, 545, 577, 552, 544, 544, 559, 547, 599, 528, 552, 578, 556, 537, 561, 561, 602, 465, 566, 503, 446, 561, 537, 561, 527, 567, 484, 507]  commits=1
+  [id 16563] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.S = type { i16, i64 }
+
+@sS = external dso_local global %struct.S, align 8
+
+; Function Attrs: noinline nounwind uwtable
+define h
+  ... [+1,020 more chars]
+[titans] rows 2272-2304/8746 OK (26.8s)
+  gen tokens/row: [508, 589, 519, 498, 612, 551, 548, 509, 617, 386, 570, 528, 613, 567, 528, 496, 567, 629, 523, 583, 543, 596, 571, 513, 374, 376, 592, 590, 530, 532, 476, 407]  commits=1
+  [id 105366] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.28 = external hidden unnamed_addr constant [3 x i8], align 1
+@.str.29 = external hidden unnamed_addr constant [3 x i8], align 1
+
+
+  ... [+978 more chars]
+[titans] rows 2304-2336/8746 OK (27.0s)
+  gen tokens/row: [538, 530, 550, 530, 599, 558, 542, 557, 547, 572, 522, 508, 632, 421, 572, 377, 565, 593, 542, 545, 363, 537, 600, 573, 553, 523, 589, 578, 622, 532, 618, 539]  commits=1
+  [id 18451] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.D = type { i64 }
+
+@sD = external dso_local global %struct.D, align 1
+
+; Function Attrs: noinline nounwind uwtable
+define hidden
+  ... [+1,036 more chars]
+[titans] rows 2336-2368/8746 OK (36.7s)
+  gen tokens/row: [551, 513, 600, 541, 379, 541, 558, 432, 558, 474, 542, 457, 560, 657, 608, 641, 571, 592, 589, 707, 559, 617, 603, 538, 615, 528, 680, 585, 844, 557, 613, 508]  commits=1
+  [id 16132] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.L = type { i32, i32 }
+
+@sL = external dso_local global %struct.L, align 4
+
+; Function Attrs: nocallback nofree nounwind willret
+  ... [+1,101 more chars]
+[titans] rows 2368-2400/8746 OK (28.6s)
+  gen tokens/row: [551, 575, 572, 628, 490, 602, 614, 485, 523, 627, 539, 626, 620, 668, 556, 484, 612, 504, 619, 555, 549, 599, 539, 555, 539, 517, 588, 552, 594, 623, 519, 531]  commits=1
+  [id 23790] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local void @write_and_store_CBP_block_bit(ptr noundef, ptr noundef, i32 noundef, i32 nou
+  ... [+1,118 more chars]
+[titans] rows 2400-2432/8746 OK (28.5s)
+  gen tokens/row: [652, 539, 551, 576, 535, 373, 603, 522, 587, 521, 451, 564, 529, 547, 539, 630, 335, 579, 598, 593, 645, 600, 593, 633, 562, 571, 391, 586, 616, 648, 544, 527]  commits=1
+  [id 87407] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@layout = external dso_local global i32, align 4
+@.str = external hidden unnamed_addr constant [2 x i8], align 1
+@.str.1 = external hid
+  ... [+1,310 more chars]
+[titans] rows 2432-2464/8746 OK (31.2s)
+  gen tokens/row: [624, 506, 713, 648, 376, 553, 616, 512, 558, 374, 569, 634, 471, 558, 570, 570, 729, 570, 526, 535, 503, 585, 550, 569, 605, 579, 625, 595, 384, 598, 604, 392]  commits=1
+  [id 66613] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @init_lists.extracted.5.extracted(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr 
+  ... [+1,193 more chars]
+[titans] rows 2464-2496/8746 OK (28.6s)
+  gen tokens/row: [573, 568, 588, 599, 582, 518, 378, 378, 595, 575, 599, 599, 562, 380, 643, 577, 524, 385, 573, 629, 673, 556, 596, 620, 600, 601, 611, 602, 543, 574, 602, 550]  commits=1
+  [id 59768] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden void @p_bracket(ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define h
+  ... [+1,146 more chars]
+[titans] rows 2496-2528/8746 OK (28.1s)
+  gen tokens/row: [601, 550, 573, 601, 617, 512, 602, 601, 602, 601, 602, 648, 602, 602, 606, 522, 575, 590, 584, 638, 522, 547, 557, 385, 574, 576, 505, 600, 502, 480, 583, 602]  commits=1
+  [id 8897] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@nfails = external dso_local global i32, align 4
+@.str = external hidden unnamed_addr constant [42 x i8], align 1
+@.str.43 = external h
+  ... [+1,277 more chars]
+[titans] rows 2528-2560/8746 OK (29.6s)
+  gen tokens/row: [603, 614, 612, 570, 602, 602, 602, 553, 604, 604, 685, 552, 392, 498, 676, 586, 595, 540, 626, 585, 631, 564, 604, 604, 618, 395, 600, 578, 562, 604, 400, 498]  commits=1
+  [id 8822] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@nfails = external dso_local global i32, align 4
+@.str = external hidden unnamed_addr constant [42 x i8], align 1
+@.str.186 = external 
+  ... [+1,282 more chars]
+[titans] rows 2560-2592/8746 OK (29.5s)
+  gen tokens/row: [687, 551, 553, 587, 605, 598, 571, 571, 593, 568, 549, 500, 458, 663, 605, 449, 605, 605, 545, 449, 449, 605, 605, 605, 605, 449, 583, 612, 614, 534, 633, 500]  commits=1
+  [id 68615] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @smpUMHEXBipredIntegerPelBlockMotionSearch.extracted.159(ptr %v1, ptr %v2,
+  ... [+1,215 more chars]
+[titans] rows 2592-2624/8746 OK (28.6s)
+  gen tokens/row: [622, 587, 515, 618, 527, 615, 570, 521, 617, 616, 505, 605, 581, 398, 466, 466, 579, 466, 580, 315, 466, 575, 585, 583, 582, 668, 483, 490, 558, 631, 591, 572]  commits=1
+  [id 22527] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.25 = external hidden unnamed_addr constant [7 x i8], align 1
+
+declare i32 @printf(ptr noundef, ...) #0
+
+; Function Attrs: noinlin
+  ... [+1,312 more chars]
+[titans] rows 2624-2656/8746 OK (31.0s)
+  gen tokens/row: [671, 569, 587, 554, 554, 510, 588, 612, 613, 583, 584, 509, 617, 652, 514, 530, 510, 603, 590, 555, 620, 560, 589, 576, 479, 593, 652, 548, 523, 559, 556, 720]  commits=1
+  [id 68045] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @SetupLargerBlocks.extracted.63(i32 %.reload74, ptr %.reload73, ptr %v1,
+  ... [+1,231 more chars]
+[titans] rows 2656-2688/8746 OK (32.4s)
+  gen tokens/row: [645, 666, 571, 749, 582, 630, 566, 394, 546, 601, 623, 591, 603, 617, 561, 571, 693, 641, 471, 607, 638, 594, 603, 596, 654, 630, 661, 605, 603, 623, 633, 586]  commits=1
+  [id 68762] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@block_type_shift_factor = external dso_local constant [8 x i16], align 2
+@SubPelThreshold1 = external dso_local global i16, align 2
+
+;
+  ... [+1,273 more chars]
+[titans] rows 2688-2720/8746 OK (30.2s)
+  gen tokens/row: [633, 626, 641, 603, 614, 638, 578, 552, 703, 485, 592, 579, 597, 480, 617, 692, 621, 627, 583, 651, 575, 578, 637, 590, 427, 608, 627, 495, 588, 632, 643, 562]  commits=1
+  [id 6069] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @QRiterate.extracted.1.extracted.4(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  b
+  ... [+1,246 more chars]
+[titans] rows 2720-2752/8746 OK (29.6s)
+  gen tokens/row: [646, 574, 557, 629, 596, 575, 579, 608, 681, 539, 621, 622, 639, 503, 602, 350, 664, 566, 634, 700, 633, 659, 543, 637, 523, 589, 564, 576, 618, 640, 575, 567]  commits=1
+  [id 39987] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local i32 @main(i32 noundef %v1, ptr noundef %v2) #0 {
+codeRepl:
+  %v3 = alloca i32, alig
+  ... [+1,356 more chars]
+[titans] rows 2752-2784/8746 OK (34.8s)
+  gen tokens/row: [593, 630, 664, 628, 559, 638, 571, 648, 573, 640, 539, 609, 653, 559, 708, 801, 641, 626, 579, 573, 598, 566, 658, 613, 617, 549, 593, 400, 629, 512, 610, 614]  commits=1
+  [id 34627] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,330 more chars]
+[titans] rows 2784-2816/8746 OK (29.7s)
+  gen tokens/row: [565, 633, 695, 597, 611, 614, 399, 523, 562, 613, 562, 576, 568, 653, 645, 653, 568, 577, 513, 645, 589, 569, 678, 396, 579, 666, 635, 401, 670, 641, 581, 570]  commits=1
+  [id 105659] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @alocv.extracted(ptr %v1) #0 {
+newFuncRoot:
+  br label %codeRepl
+
+codeRe
+  ... [+1,296 more chars]
+[titans] rows 2816-2848/8746 OK (29.9s)
+  gen tokens/row: [596, 634, 615, 656, 641, 399, 598, 594, 401, 674, 579, 569, 603, 605, 591, 606, 612, 698, 398, 582, 695, 545, 589, 653, 401, 399, 398, 619, 573, 378, 544, 508]  commits=1
+  [id 50879] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden void @realize_virt_arrays.extracted.42(ptr, ptr, ptr, ptr, ptr, ptr, ptr, pt
+  ... [+1,301 more chars]
+[titans] rows 2848-2880/8746 OK (28.7s)
+  gen tokens/row: [398, 606, 598, 659, 403, 659, 649, 434, 398, 660, 403, 498, 399, 403, 401, 401, 492, 401, 558, 398, 398, 616, 400, 564, 628, 524, 594, 399, 666, 671, 664, 399]  commits=1
+  [id 118792] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @LanguageDefine.extracted.1.extracted(ptr %v1) #0 {
+newFuncRoot:
+  br labe
+  ... [+784 more chars]
+[titans] rows 2880-2912/8746 OK (27.8s)
+  gen tokens/row: [401, 400, 400, 594, 401, 399, 400, 400, 402, 616, 401, 613, 595, 401, 401, 401, 401, 401, 616, 401, 402, 653, 612, 568, 613, 398, 576, 496, 476, 580, 401, 565]  commits=1
+  [id 119175] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @VerticalHyphenate.extracted.14.extracted(ptr %v1) #0 {
+newFuncRoot:
+  br 
+  ... [+788 more chars]
+[titans] rows 2912-2944/8746 OK (33.4s)
+  gen tokens/row: [574, 477, 586, 568, 676, 595, 404, 375, 402, 402, 472, 605, 640, 401, 640, 659, 586, 470, 585, 643, 583, 437, 641, 649, 641, 765, 672, 634, 557, 572, 580, 638]  commits=1
+  [id 65549] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local i32 @addvheader(ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+defin
+  ... [+1,191 more chars]
+[titans] rows 2944-2976/8746 OK (29.9s)
+  gen tokens/row: [402, 559, 602, 585, 402, 635, 705, 403, 616, 574, 576, 599, 403, 403, 403, 592, 403, 614, 403, 621, 610, 531, 624, 588, 561, 653, 576, 635, 528, 586, 628, 540]  commits=1
+  [id 116932] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @FixAndPrintObject.extracted.9.extracted(ptr %v1) #0 {
+newFuncRoot:
+  br l
+  ... [+795 more chars]
+[titans] rows 2976-3008/8746 OK (29.4s)
+  gen tokens/row: [656, 672, 605, 634, 616, 470, 528, 376, 619, 616, 659, 644, 645, 612, 468, 637, 637, 534, 620, 657, 492, 484, 480, 618, 558, 594, 601, 571, 608, 668, 613, 613]  commits=1
+  [id 66093] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @ExtendOK.extracted(i64 %v1, ptr %v2, ptr %v3, ptr %v4, i64 %v5, ptr %v6
+  ... [+1,289 more chars]
+[titans] rows 3008-3040/8746 OK (30.5s)
+  gen tokens/row: [480, 550, 550, 625, 576, 573, 618, 543, 596, 539, 650, 585, 495, 586, 576, 634, 609, 640, 657, 608, 652, 631, 576, 615, 602, 617, 600, 557, 574, 458, 458, 697]  commits=1
+  [id 116773] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @FixAndPrintObject.extracted.251(ptr %v1, ptr %v2, ptr %v3, ptr %v4) #0 
+  ... [+804 more chars]
+[titans] rows 3040-3072/8746 OK (29.3s)
+  gen tokens/row: [458, 459, 683, 568, 549, 660, 459, 537, 650, 607, 458, 631, 623, 420, 531, 537, 684, 679, 640, 565, 624, 662, 611, 662, 591, 642, 520, 619, 624, 619, 655, 559]  commits=1
+  [id 111341] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_hold = external global ptr, align 8
+@zz_lengths = external global [0 x i8], align 1
+
+; Function Attrs: noinline nounwind uwtable
+de
+  ... [+840 more chars]
+[titans] rows 3072-3104/8746 OK (33.5s)
+  gen tokens/row: [672, 644, 664, 601, 453, 514, 652, 599, 623, 574, 604, 562, 587, 657, 574, 680, 592, 695, 608, 589, 646, 597, 562, 601, 537, 774, 459, 459, 596, 567, 618, 626]  commits=1
+  [id 78927] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@table = external hidden global [256 x i64], align 8
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @strsearch.extracted
+  ... [+1,337 more chars]
+[titans] rows 3104-3136/8746 OK (30.8s)
+  gen tokens/row: [621, 576, 589, 619, 629, 662, 629, 640, 595, 645, 475, 651, 679, 589, 652, 591, 626, 620, 595, 615, 602, 699, 451, 637, 708, 418, 534, 418, 693, 594, 579, 589]  commits=1
+  [id 31160] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare i32 @cdist0(...) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @compl_lift_onset.extracted.12.extracted(ptr
+  ... [+1,377 more chars]
+[titans] rows 3136-3168/8746 OK (32.0s)
+  gen tokens/row: [589, 585, 619, 733, 619, 704, 597, 569, 705, 642, 705, 462, 705, 579, 615, 622, 686, 608, 620, 648, 387, 587, 503, 616, 620, 601, 657, 650, 666, 539, 623, 511]  commits=1
+  [id 95193] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @initialize_sources.extracted.20(ptr %v1, ptr %v2, ptr %v3, ptr %v4) #0 
+  ... [+1,348 more chars]
+[titans] rows 3168-3200/8746 OK (30.7s)
+  gen tokens/row: [622, 638, 631, 597, 375, 607, 474, 660, 579, 709, 479, 668, 565, 635, 609, 603, 691, 584, 653, 531, 579, 565, 640, 632, 617, 711, 628, 644, 665, 564, 606, 619]  commits=1
+  [id 93245] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,402 more chars]
+[titans] rows 3200-3232/8746 OK (29.2s)
+  gen tokens/row: [493, 563, 547, 633, 657, 530, 608, 574, 613, 630, 629, 563, 611, 405, 608, 645, 643, 521, 581, 433, 641, 521, 391, 583, 600, 567, 673, 609, 609, 521, 604, 603]  commits=1
+  [id 97361] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @pager_lookup.extracted.571(ptr %v1, ptr %v2, i32 %v3, ptr %v4, ptr %v5, p
+  ... [+960 more chars]
+[titans] rows 3232-3264/8746 OK (31.7s)
+  gen tokens/row: [484, 595, 653, 602, 550, 606, 586, 576, 589, 585, 665, 435, 506, 641, 519, 515, 623, 379, 627, 722, 551, 577, 643, 599, 630, 642, 550, 619, 634, 716, 516, 701]  commits=1
+  [id 97357] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden i32 @sqlite3PagerUnref(ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+d
+  ... [+965 more chars]
+[titans] rows 3264-3296/8746 OK (31.5s)
+  gen tokens/row: [563, 704, 450, 658, 666, 524, 604, 616, 622, 583, 654, 557, 492, 627, 632, 710, 693, 721, 631, 677, 658, 572, 655, 625, 648, 680, 529, 725, 651, 610, 653, 608]  commits=1
+  [id 104014] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: inlinehint nounwind uwtable
+declare hidden ptr @term_FirstArgument(ptr noundef) #0
+
+; Function Attrs: inlinehint noun
+  ... [+1,264 more chars]
+[titans] rows 3296-3328/8746 OK (31.6s)
+  gen tokens/row: [598, 641, 714, 609, 680, 687, 724, 601, 588, 642, 684, 734, 530, 665, 612, 639, 641, 606, 624, 641, 599, 633, 405, 459, 586, 647, 626, 675, 643, 618, 660, 701]  commits=1
+  [id 1027] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @LookToRead_Look_Exact.extracted(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %
+  ... [+1,094 more chars]
+[titans] rows 3328-3360/8746 OK (31.8s)
+  gen tokens/row: [628, 658, 708, 727, 650, 630, 655, 723, 574, 656, 606, 691, 584, 632, 671, 686, 719, 624, 627, 722, 738, 722, 589, 664, 647, 489, 616, 612, 581, 666, 587, 612]  commits=1
+  [id 35494] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @main.extracted.2(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br label %codeRe
+  ... [+1,391 more chars]
+[titans] rows 3360-3392/8746 OK (31.3s)
+  gen tokens/row: [560, 651, 684, 659, 648, 710, 637, 584, 570, 610, 527, 619, 654, 707, 434, 615, 564, 428, 647, 631, 623, 558, 632, 411, 642, 585, 725, 658, 667, 606, 607, 662]  commits=1
+  [id 95948] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @btreeCursor.extracted.1399(ptr %.ce.reload, ptr %v1, ptr %v2, ptr %v3, 
+  ... [+1,030 more chars]
+[titans] rows 3392-3424/8746 OK (31.6s)
+  gen tokens/row: [684, 506, 695, 717, 543, 623, 680, 654, 612, 675, 728, 652, 652, 593, 637, 679, 615, 657, 585, 652, 624, 624, 653, 614, 693, 592, 584, 537, 652, 652, 643, 680]  commits=1
+  [id 74016] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @couple_lossless.extracted.990(ptr %v1, ptr %v2, ptr %v3, ptr %.ce.out) 
+  ... [+1,405 more chars]
+[titans] rows 3424-3456/8746 OK (30.2s)
+  gen tokens/row: [597, 638, 609, 592, 650, 612, 511, 652, 707, 705, 647, 584, 595, 502, 654, 651, 653, 652, 662, 588, 652, 498, 631, 653, 648, 666, 655, 652, 654, 583, 652, 669]  commits=1
+  [id 101612] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.AuxData = type { ptr, ptr }
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @sqlite3_set_auxdata.extracted.97(ptr
+  ... [+1,203 more chars]
+[titans] rows 3456-3488/8746 OK (30.7s)
+  gen tokens/row: [713, 589, 649, 593, 528, 646, 703, 632, 684, 627, 625, 612, 654, 654, 596, 654, 630, 654, 569, 656, 667, 593, 688, 612, 610, 602, 611, 583, 566, 695, 620, 615]  commits=1
+  [id 34915] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,501 more chars]
+[titans] rows 3488-3520/8746 OK (31.5s)
+  gen tokens/row: [654, 654, 656, 687, 672, 668, 438, 668, 547, 691, 530, 698, 673, 598, 726, 649, 711, 687, 714, 506, 576, 673, 730, 684, 633, 666, 643, 569, 562, 668, 698, 600]  commits=1
+  [id 19659] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden i1 @foo.extracted(ptr, ptr, ptr, ptr, ptr, ptr, ptr) #0
+
+; Function Attrs: n
+  ... [+1,418 more chars]
+[titans] rows 3520-3552/8746 OK (32.5s)
+  gen tokens/row: [736, 581, 598, 627, 670, 669, 702, 629, 729, 593, 674, 639, 622, 743, 733, 639, 601, 709, 483, 684, 748, 660, 638, 473, 625, 683, 615, 704, 717, 547, 597, 651]  commits=1
+  [id 105859] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden void @mseqcat.codeRepl3(ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, pt
+  ... [+1,502 more chars]
+[titans] rows 3552-3584/8746 OK (32.5s)
+  gen tokens/row: [599, 604, 723, 500, 631, 504, 598, 650, 594, 598, 672, 648, 587, 608, 440, 623, 618, 672, 741, 618, 608, 633, 636, 602, 673, 587, 707, 540, 619, 611, 637, 597]  commits=1
+  [id 114049] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_hold = external global ptr, align 8
+@zz_res = external global ptr, align 8
+
+; Function Attrs: noinline nounwind uwtable
+define hidd
+  ... [+1,385 more chars]
+[titans] rows 3584-3616/8746 OK (33.1s)
+  gen tokens/row: [589, 554, 630, 656, 496, 690, 580, 689, 692, 598, 757, 496, 620, 637, 677, 628, 573, 554, 638, 602, 622, 615, 533, 670, 682, 730, 626, 579, 700, 651, 730, 638]  commits=1
+  [id 45696] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden void @heap_adjust(ptr noundef, ptr noundef, i32 noundef, i32 noundef) #0
+
+; Function 
+  ... [+1,262 more chars]
+[titans] rows 3616-3648/8746 OK (33.2s)
+  gen tokens/row: [736, 682, 691, 607, 579, 610, 663, 613, 729, 504, 511, 605, 603, 619, 653, 416, 521, 712, 754, 648, 527, 563, 754, 655, 667, 614, 614, 612, 391, 644, 674, 432]  commits=1
+  [id 84249] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @quant_compare.extracted(i32 %v1, ptr %v2, i32 %v3, ptr %v4, double %v5, 
+  ... [+1,437 more chars]
+[titans] rows 3648-3680/8746 OK (33.4s)
+  gen tokens/row: [499, 499, 759, 559, 713, 676, 600, 698, 655, 592, 637, 657, 617, 613, 662, 617, 598, 661, 677, 664, 612, 544, 700, 637, 591, 646, 646, 675, 651, 623, 526, 671]  commits=1
+  [id 115059] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @Constrained.extracted.96(ptr %v1, ptr %v2, ptr %v3, ptr %.out) #0 {
+new
+  ... [+864 more chars]
+[titans] rows 3680-3712/8746 OK (34.2s)
+  gen tokens/row: [605, 648, 779, 695, 608, 601, 641, 544, 709, 601, 619, 589, 724, 479, 607, 699, 610, 617, 687, 728, 596, 629, 575, 732, 629, 659, 665, 566, 568, 652, 617, 546]  commits=1
+  [id 92960] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,474 more chars]
+[titans] rows 3712-3744/8746 OK (34.2s)
+  gen tokens/row: [686, 628, 635, 632, 602, 686, 625, 733, 704, 600, 533, 613, 652, 703, 646, 650, 741, 683, 596, 634, 571, 781, 605, 654, 692, 590, 605, 631, 630, 603, 605, 606]  commits=1
+  [id 53322] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden i32 @luaD_precall(ptr noundef, ptr noundef, i32 noundef) #0
+
+declare hidden void @lua
+  ... [+1,487 more chars]
+[titans] rows 3744-3776/8746 OK (31.2s)
+  gen tokens/row: [630, 603, 482, 605, 456, 606, 555, 717, 602, 606, 612, 671, 518, 711, 602, 613, 606, 646, 479, 618, 606, 605, 584, 565, 606, 649, 603, 606, 688, 622, 607, 595]  commits=1
+  [id 16323] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.E = type { i64, i64 }
+
+@sE = external dso_local global %struct.E, align 8
+
+; Function Attrs: noinline nounwind uwtable
+define h
+  ... [+1,237 more chars]
+[titans] rows 3776-3808/8746 OK (31.1s)
+  gen tokens/row: [718, 590, 437, 690, 604, 616, 607, 628, 619, 640, 606, 620, 626, 639, 606, 608, 607, 601, 643, 562, 617, 491, 719, 641, 613, 634, 713, 621, 522, 646, 641, 608]  commits=1
+  [id 68982] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local i32 @get_mem2Dint64(ptr noundef, i32 noundef, i32 noundef) #0
+
+; Function Attrs: n
+  ... [+1,466 more chars]
+[titans] rows 3808-3840/8746 OK (34.6s)
+  gen tokens/row: [618, 632, 626, 717, 633, 665, 682, 698, 492, 645, 731, 704, 698, 648, 659, 648, 629, 670, 748, 618, 710, 656, 789, 646, 651, 405, 684, 669, 671, 732, 761, 580]  commits=1
+  [id 72247] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,495 more chars]
+[titans] rows 3840-3872/8746 OK (33.2s)
+  gen tokens/row: [698, 616, 693, 632, 633, 678, 713, 638, 700, 622, 673, 593, 616, 697, 668, 633, 738, 755, 677, 654, 658, 698, 649, 550, 622, 715, 627, 716, 764, 616, 595, 543]  commits=1
+  [id 60926] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,542 more chars]
+[titans] rows 3872-3904/8746 OK (34.8s)
+  gen tokens/row: [452, 582, 676, 659, 738, 630, 616, 681, 654, 509, 585, 631, 580, 648, 707, 649, 631, 645, 652, 751, 689, 634, 688, 699, 711, 651, 691, 795, 655, 673, 636, 636]  commits=1
+  [id 121395] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @deflate.extracted.132(ptr %v1) #0 {
+newFuncRoot:
+  br label %b1
+
+b1:   
+  ... [+788 more chars]
+[titans] rows 3904-3936/8746 OK (34.5s)
+  gen tokens/row: [728, 503, 439, 683, 724, 744, 685, 608, 685, 717, 686, 786, 662, 687, 688, 708, 729, 702, 778, 688, 551, 685, 635, 755, 688, 689, 617, 706, 635, 650, 537, 622]  commits=1
+  [id 48283] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@key_array = external dso_local global [33554432 x i32], align 4
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @full_ve
+  ... [+1,455 more chars]
+[titans] rows 3936-3968/8746 OK (34.5s)
+  gen tokens/row: [643, 675, 732, 637, 779, 638, 720, 693, 621, 643, 632, 588, 458, 678, 638, 658, 632, 643, 649, 622, 769, 432, 652, 719, 709, 625, 674, 680, 739, 739, 697, 633]  commits=1
+  [id 96187] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.Column = type { ptr, ptr, ptr, ptr, i8, i8, i8, i8 }
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @columnTyp
+  ... [+1,178 more chars]
+[titans] rows 3968-4000/8746 OK (33.9s)
+  gen tokens/row: [697, 663, 668, 586, 660, 636, 762, 766, 751, 617, 678, 626, 709, 679, 735, 661, 557, 633, 728, 714, 425, 743, 446, 738, 705, 647, 662, 663, 709, 622, 446, 655]  commits=1
+  [id 34288] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@TRACE = external dso_local global i32, align 4
+@.str.55 = external hidden unnamed_addr constant [18 x i8], align 1
+
+declare i32 @print
+  ... [+1,577 more chars]
+[titans] rows 4000-4032/8746 OK (35.6s)
+  gen tokens/row: [650, 610, 805, 684, 625, 647, 570, 609, 712, 416, 606, 634, 587, 609, 727, 675, 664, 609, 725, 689, 645, 591, 677, 574, 610, 521, 660, 597, 611, 689, 609, 639]  commits=1
+  [id 48572] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare ptr @name_string_ref(ptr noundef, ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @obj_eq.extract
+  ... [+1,399 more chars]
+[titans] rows 4032-4064/8746 OK (38.0s)
+  gen tokens/row: [720, 735, 712, 696, 642, 661, 700, 650, 572, 553, 710, 847, 556, 641, 668, 668, 729, 459, 668, 459, 643, 786, 614, 590, 482, 667, 696, 591, 674, 676, 702, 459]  commits=1
+  [id 70318] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @supg.extracted.95.extracted(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, 
+  ... [+1,470 more chars]
+[titans] rows 4064-4096/8746 OK (36.0s)
+  gen tokens/row: [697, 665, 630, 705, 482, 669, 677, 628, 669, 521, 627, 640, 717, 686, 639, 613, 673, 578, 619, 578, 624, 780, 618, 459, 710, 549, 653, 459, 741, 787, 803, 722]  commits=1
+  [id 57689] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @BZ2_decompress.extracted.107(ptr %v1, ptr %v2, ptr %v3, ptr %v4) #0 {
+ne
+  ... [+1,518 more chars]
+[titans] rows 4096-4128/8746 OK (35.5s)
+  gen tokens/row: [619, 534, 697, 548, 661, 662, 666, 619, 624, 594, 802, 628, 639, 637, 644, 552, 643, 766, 713, 607, 680, 682, 705, 684, 665, 662, 650, 656, 692, 661, 682, 769]  commits=1
+  [id 54146] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local void @Configlist_closure(ptr noundef) #0
+
+; Function Attrs: nounwind uwtable
+decla
+  ... [+1,487 more chars]
+[titans] rows 4128-4160/8746 OK (36.0s)
+  gen tokens/row: [617, 675, 628, 708, 811, 671, 627, 727, 635, 705, 701, 657, 672, 665, 631, 617, 645, 647, 689, 699, 681, 678, 648, 615, 625, 659, 661, 676, 629, 634, 488, 627]  commits=1
+  [id 48788] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @null_convert.extracted.31(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, 
+  ... [+1,075 more chars]
+[titans] rows 4160-4192/8746 OK (35.7s)
+  gen tokens/row: [625, 684, 656, 641, 807, 611, 632, 742, 742, 540, 728, 695, 643, 671, 737, 627, 572, 623, 743, 661, 706, 702, 604, 490, 748, 616, 693, 593, 662, 727, 673, 694]  commits=1
+  [id 29224] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,561 more chars]
+[titans] rows 4192-4224/8746 OK (36.7s)
+  gen tokens/row: [647, 674, 504, 735, 726, 748, 690, 598, 809, 539, 660, 669, 489, 604, 767, 729, 727, 564, 803, 730, 727, 735, 589, 726, 659, 828, 612, 640, 679, 727, 666, 749]  commits=1
+  [id 120384] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @zdiv.extracted.11(ptr %v1, ptr %v2, ptr %v3, ptr %v4) #0 {
+newFuncRoot:
+
+  ... [+1,344 more chars]
+[titans] rows 4224-4256/8746 OK (31.6s)
+  gen tokens/row: [574, 703, 555, 650, 670, 656, 578, 625, 574, 447, 437, 718, 723, 680, 626, 715, 656, 595, 665, 650, 676, 602, 696, 701, 547, 677, 670, 510, 626, 688, 531, 703]  commits=1
+  [id 68106] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.SubImageContainer = type { ptr, [2 x ptr] }
+
+@ref_pic_sub = external global %struct.SubImageContainer, align 8
+
+; Function Attr
+  ... [+1,087 more chars]
+[titans] rows 4256-4288/8746 OK (34.9s)
+  gen tokens/row: [684, 706, 707, 635, 630, 699, 725, 726, 723, 671, 705, 640, 678, 432, 683, 786, 677, 699, 513, 633, 433, 737, 603, 662, 648, 390, 634, 741, 687, 726, 740, 685]  commits=1
+  [id 55298] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @getdec.extracted.34(i32 %.reload13, i32 %.reload, ptr %v1, ptr %v2, ptr %
+  ... [+1,239 more chars]
+[titans] rows 4288-4320/8746 OK (37.7s)
+  gen tokens/row: [638, 712, 445, 721, 717, 543, 795, 779, 694, 700, 826, 761, 709, 552, 803, 675, 743, 778, 682, 701, 672, 704, 671, 668, 730, 816, 575, 654, 705, 750, 592, 753]  commits=1
+  [id 113284] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,588 more chars]
+[titans] rows 4320-4352/8746 OK (38.9s)
+  gen tokens/row: [621, 603, 680, 710, 668, 727, 731, 708, 622, 690, 711, 622, 790, 646, 699, 538, 694, 851, 707, 729, 542, 613, 727, 763, 582, 761, 576, 693, 669, 740, 798, 780]  commits=1
+  [id 22637] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @biari_encode_symbol_eq_prob.extracted.24(ptr %v1, ptr %v2) #0 {
+newFuncR
+  ... [+1,201 more chars]
+[titans] rows 4352-4384/8746 OK (34.3s)
+  gen tokens/row: [633, 703, 737, 716, 613, 737, 767, 765, 584, 640, 661, 627, 655, 717, 455, 596, 737, 661, 765, 735, 653, 686, 650, 642, 500, 725, 483, 684, 666, 702, 527, 421]  commits=1
+  [id 121011] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local void @make_uint_array(ptr noundef, ptr noundef, i32 noundef) #0
+
+; Function Attrs:
+  ... [+1,273 more chars]
+[titans] rows 4384-4416/8746 OK (37.9s)
+  gen tokens/row: [422, 645, 616, 677, 649, 642, 420, 760, 788, 557, 682, 456, 842, 822, 747, 745, 522, 688, 424, 586, 665, 425, 716, 696, 813, 657, 657, 682, 714, 715, 640, 737]  commits=1
+  [id 85024] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @start_input_bmp.extracted.3(ptr %v1) #0 {
+newFuncRoot:
+  br label %b1
+
+
+  ... [+760 more chars]
+[titans] rows 4416-4448/8746 OK (37.0s)
+  gen tokens/row: [673, 489, 725, 469, 648, 670, 778, 730, 683, 647, 800, 715, 795, 707, 497, 648, 644, 758, 673, 664, 674, 778, 757, 637, 705, 828, 559, 686, 616, 700, 654, 752]  commits=1
+  [id 59361] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @cli_loadpdb.extracted.102(ptr %v1, ptr %v2, ptr %v3) #0 {
+newFuncRoot:
+ 
+  ... [+1,382 more chars]
+[titans] rows 4448-4480/8746 OK (36.2s)
+  gen tokens/row: [652, 817, 642, 700, 719, 664, 698, 721, 770, 609, 747, 805, 702, 557, 696, 491, 662, 632, 780, 500, 590, 765, 658, 721, 687, 659, 686, 754, 670, 685, 538, 636]  commits=1
+  [id 41206] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare ptr @TreeCCOperationFindCase(ptr noundef, ptr noundef, ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hidd
+  ... [+1,453 more chars]
+[titans] rows 4480-4512/8746 OK (37.4s)
+  gen tokens/row: [624, 662, 656, 744, 652, 712, 736, 762, 805, 659, 595, 502, 635, 529, 689, 638, 699, 647, 813, 702, 707, 686, 823, 727, 723, 802, 657, 802, 506, 740, 703, 734]  commits=1
+  [id 55041] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,633 more chars]
+[titans] rows 4512-4544/8746 OK (38.5s)
+  gen tokens/row: [530, 690, 733, 723, 680, 677, 710, 748, 741, 776, 732, 673, 542, 797, 613, 692, 807, 658, 778, 857, 717, 778, 546, 667, 727, 618, 690, 695, 759, 584, 584, 684]  commits=1
+  [id 116921] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @FixAndPrintObject.extracted.79(ptr %v1, ptr %v2) #0 {
+newFuncRoot:
+  br 
+  ... [+1,027 more chars]
+[titans] rows 4544-4576/8746 OK (37.5s)
+  gen tokens/row: [685, 649, 703, 543, 794, 795, 682, 347, 710, 725, 657, 760, 577, 846, 694, 677, 634, 576, 772, 676, 756, 700, 686, 708, 758, 814, 741, 703, 798, 742, 802, 485]  commits=1
+  [id 14568] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,644 more chars]
+[titans] rows 4576-4608/8746 OK (36.2s)
+  gen tokens/row: [658, 786, 597, 678, 814, 721, 679, 764, 698, 486, 691, 661, 650, 486, 485, 486, 486, 486, 485, 798, 486, 485, 674, 487, 680, 788, 487, 486, 718, 500, 675, 796]  commits=1
+  [id 62393] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @llex.extracted.28(ptr %v1, ptr %.out) #0 {
+newFuncRoot:
+  br label %b1
+
+b
+  ... [+1,273 more chars]
+[titans] rows 4608-4640/8746 OK (37.1s)
+  gen tokens/row: [833, 486, 633, 487, 486, 486, 695, 759, 735, 487, 748, 682, 747, 711, 645, 486, 627, 487, 789, 789, 627, 745, 487, 487, 688, 781, 738, 735, 607, 774, 487, 487]  commits=1
+  [id 90039] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@SHIFT_2 = external dso_local global [4096 x i8], align 1
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @m_preprocess.e
+  ... [+1,626 more chars]
+[titans] rows 4640-4672/8746 OK (35.6s)
+  gen tokens/row: [487, 487, 487, 723, 790, 720, 684, 679, 743, 791, 608, 771, 488, 751, 669, 680, 704, 792, 723, 666, 487, 509, 792, 487, 600, 737, 691, 675, 747, 701, 799, 488]  commits=1
+  [id 113581] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_size = external global i32, align 4
+@zz_free = external global [0 x ptr], align 8
+@zz_hold = external global ptr, align 8
+
+; Functi
+  ... [+923 more chars]
+[titans] rows 4672-4704/8746 OK (39.5s)
+  gen tokens/row: [590, 710, 635, 641, 454, 723, 691, 658, 752, 828, 744, 554, 598, 775, 682, 641, 773, 740, 487, 665, 698, 597, 833, 569, 625, 446, 615, 659, 705, 845, 596, 773]  commits=1
+  [id 43964] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@gs_identity_matrix = external dso_local global { float, [4 x i8], i64, float, [4 x i8], i64, float, [4 x i8], i64, float, [4 x i8], i6
+  ... [+1,167 more chars]
+[titans] rows 4704-4736/8746 OK (36.2s)
+  gen tokens/row: [751, 812, 743, 654, 764, 585, 699, 556, 668, 718, 707, 726, 666, 688, 538, 672, 682, 763, 747, 532, 746, 481, 734, 720, 446, 677, 644, 667, 696, 728, 642, 756]  commits=1
+  [id 67848] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare void @free_mem4Dshort(ptr noundef, i32 noundef, i32 noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void
+  ... [+1,430 more chars]
+[titans] rows 4736-4768/8746 OK (102.6s)
+  gen tokens/row: [765, 534, 647, 694, 770, 776, 776, 632, 880, 723, 681, 771, 738, 742, 692, 694, 2048 NO-EOS, 737, 744, 711, 830, 659, 680, 669, 604, 565, 713, 746, 750, 649, 748, 644]  commits=2
+  [id 32242] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@stdout = external global ptr, align 8
+@.str.25 = external hidden unnamed_addr constant [6 x i8], align 1
+
+; Function Attrs: nounwind
+d
+  ... [+1,659 more chars]
+[titans] rows 4768-4800/8746 OK (37.6s)
+  gen tokens/row: [747, 495, 761, 762, 732, 768, 728, 553, 727, 566, 692, 729, 831, 746, 752, 653, 828, 681, 624, 593, 762, 743, 772, 808, 707, 698, 575, 609, 758, 817, 808, 788]  commits=1
+  [id 49447] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden void @h2v1_downsample.extracted.12(ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, p
+  ... [+1,657 more chars]
+[titans] rows 4800-4832/8746 OK (35.4s)
+  gen tokens/row: [598, 551, 367, 720, 747, 749, 587, 778, 731, 745, 751, 696, 564, 788, 682, 724, 654, 756, 756, 726, 754, 694, 749, 785, 743, 784, 745, 690, 763, 710, 585, 762]  commits=1
+  [id 97313] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define hidden void @pagerUnlockAndRollback(ptr noundef %v1) #0 {
+  %v2 = alloca ptr, align 8
+  store
+  ... [+1,177 more chars]
+[titans] rows 4832-4864/8746 OK (38.6s)
+  gen tokens/row: [755, 751, 689, 738, 556, 502, 839, 787, 819, 800, 705, 699, 676, 757, 799, 679, 728, 620, 715, 769, 806, 672, 713, 694, 690, 827, 581, 819, 731, 715, 664, 738]  commits=1
+  [id 75991] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,716 more chars]
+[titans] rows 4864-4896/8746 OK (38.3s)
+  gen tokens/row: [666, 802, 593, 783, 671, 707, 711, 561, 779, 739, 852, 692, 631, 760, 770, 743, 694, 710, 687, 713, 801, 771, 706, 657, 458, 668, 611, 671, 723, 511, 814, 727]  commits=1
+  [id 50395] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,698 more chars]
+[titans] rows 4896-4928/8746 OK (39.3s)
+  gen tokens/row: [810, 716, 738, 787, 604, 706, 767, 770, 617, 788, 743, 617, 738, 706, 723, 872, 824, 707, 795, 740, 823, 682, 749, 729, 730, 663, 725, 678, 669, 614, 840, 791]  commits=1
+  [id 72475] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,030 more chars]
+[titans] rows 4928-4960/8746 OK (37.4s)
+  gen tokens/row: [798, 740, 760, 720, 679, 660, 585, 771, 546, 726, 811, 807, 778, 827, 663, 810, 721, 761, 724, 715, 734, 527, 565, 734, 413, 791, 733, 785, 742, 811, 831, 686]  commits=1
+  [id 99371] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,800 more chars]
+[titans] rows 4960-4992/8746 OK (38.6s)
+  gen tokens/row: [635, 701, 599, 717, 522, 862, 686, 839, 722, 703, 719, 786, 778, 719, 725, 752, 736, 709, 686, 667, 727, 444, 847, 762, 739, 730, 669, 807, 672, 719, 843, 615]  commits=1
+  [id 98004] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @sqlite3AddCheckConstraint.extracted(ptr %v1, ptr %v2, ptr %v3, ptr %v4, p
+  ... [+1,266 more chars]
+[titans] rows 4992-5024/8746 OK (40.5s)
+  gen tokens/row: [683, 734, 700, 840, 806, 814, 737, 758, 731, 684, 754, 584, 684, 752, 753, 548, 548, 773, 852, 681, 601, 683, 797, 754, 684, 716, 777, 780, 490, 534, 789, 901]  commits=1
+  [id 8723] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.MemArrays = type { [4 x i8], [4 x i8] }
+
+; Function Attrs: nounwind
+declare i64 @strlen(ptr noundef) #0
+
+; Function Attrs: noin
+  ... [+1,526 more chars]
+[titans] rows 5024-5056/8746 OK (41.4s)
+  gen tokens/row: [571, 801, 767, 685, 730, 605, 667, 523, 810, 739, 823, 796, 692, 423, 727, 645, 881, 660, 770, 733, 741, 789, 718, 789, 690, 531, 680, 761, 659, 708, 739, 765]  commits=1
+  [id 50300] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @skip_variable.extracted.26(ptr %v1, i64 %.reload, ptr %v2, ptr %v3, ptr
+  ... [+1,035 more chars]
+[titans] rows 5056-5088/8746 OK (40.1s)
+  gen tokens/row: [666, 740, 809, 746, 738, 766, 785, 821, 746, 757, 712, 683, 714, 824, 784, 758, 856, 598, 768, 725, 554, 856, 714, 423, 747, 769, 781, 610, 646, 646, 769, 764]  commits=1
+  [id 59841] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden i8 @p_b_symbol(ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hi
+  ... [+1,391 more chars]
+[titans] rows 5088-5120/8746 OK (40.2s)
+  gen tokens/row: [762, 879, 800, 869, 731, 762, 753, 682, 706, 843, 821, 773, 780, 770, 724, 753, 726, 842, 755, 634, 715, 786, 641, 719, 772, 750, 860, 847, 575, 854, 776, 827]  commits=1
+  [id 74520] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden i1 @get_setup_template.extracted.477(ptr, ptr, i64, ptr, i64, ptr, double, p
+  ... [+1,721 more chars]
+[titans] rows 5120-5152/8746 OK (36.7s)
+  gen tokens/row: [725, 695, 621, 713, 622, 712, 569, 752, 766, 719, 677, 715, 722, 641, 776, 714, 772, 740, 796, 735, 761, 772, 622, 694, 595, 731, 677, 811, 742, 517, 760, 751]  commits=1
+  [id 94010] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local ptr @so_init_name(ptr noundef, ptr noundef) #0
+
+declare ptr @symbol_boundp(ptr nou
+  ... [+1,690 more chars]
+[titans] rows 5152-5184/8746 OK (40.6s)
+  gen tokens/row: [688, 606, 758, 856, 763, 650, 780, 762, 770, 684, 740, 585, 759, 871, 836, 751, 755, 758, 749, 840, 740, 591, 589, 798, 764, 718, 739, 839, 795, 798, 892, 470]  commits=1
+  [id 90152] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden void @byte_reverse(ptr noundef, i32 noundef) #0
+
+; Function Attrs: nounwind uwtable
+d
+  ... [+1,421 more chars]
+[titans] rows 5184-5216/8746 OK (40.0s)
+  gen tokens/row: [771, 728, 853, 684, 739, 777, 451, 735, 777, 527, 566, 721, 756, 777, 843, 789, 783, 770, 722, 803, 784, 787, 731, 780, 525, 869, 792, 820, 779, 793, 785, 817]  commits=1
+  [id 68941] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.11 = external hidden unnamed_addr constant [22 x i8], align 1
+
+; Function Attrs: nounwind allocsize(0,1)
+declare noalias ptr @cal
+  ... [+1,696 more chars]
+[titans] rows 5216-5248/8746 OK (43.6s)
+  gen tokens/row: [779, 912, 738, 449, 675, 761, 636, 747, 787, 704, 378, 787, 782, 773, 755, 740, 549, 845, 870, 766, 874, 773, 873, 798, 769, 665, 655, 733, 789, 843, 911, 802]  commits=2
+  [id 76691] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@stderr = external global ptr, align 8
+@.str.2 = external hidden unnamed_addr constant [10 x i8], align 1
+@.str.3 = external hidden unn
+  ... [+1,731 more chars]
+[titans] rows 5248-5280/8746 OK (43.4s)
+  gen tokens/row: [812, 730, 564, 549, 827, 785, 791, 741, 804, 533, 737, 706, 637, 766, 737, 806, 809, 835, 534, 665, 454, 804, 771, 722, 782, 655, 946, 882, 911, 771, 804, 720]  commits=1
+  [id 77363] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local i32 @ord_Compare(ptr noundef, ptr noundef, ptr noundef, ptr noundef) #0
+
+; Functio
+  ... [+1,719 more chars]
+[titans] rows 5280-5312/8746 OK (41.0s)
+  gen tokens/row: [796, 377, 865, 734, 738, 831, 823, 691, 706, 819, 699, 771, 735, 782, 672, 796, 699, 795, 746, 730, 783, 798, 458, 754, 788, 800, 766, 763, 833, 777, 779, 753]  commits=1
+  [id 3124] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.1 = external hidden unnamed_addr constant [28 x i8], align 1
+
+declare i32 @printf(ptr noundef, ...) #0
+
+; Function Attrs: noretur
+  ... [+1,794 more chars]
+[titans] rows 5312-5344/8746 OK (41.0s)
+  gen tokens/row: [714, 619, 731, 737, 376, 631, 757, 808, 800, 479, 627, 810, 659, 728, 625, 743, 848, 811, 750, 534, 693, 736, 786, 759, 641, 751, 750, 632, 758, 735, 868, 834]  commits=1
+  [id 33807] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@skip_make_sparse = external global i32, align 4
+@.str.3 = external hidden unnamed_addr constant [14 x i8], align 1
+
+; Function Attrs: 
+  ... [+1,571 more chars]
+[titans] rows 5344-5376/8746 OK (43.0s)
+  gen tokens/row: [737, 900, 764, 703, 763, 835, 720, 650, 489, 804, 505, 760, 937, 727, 730, 725, 716, 729, 711, 924, 478, 792, 851, 653, 813, 749, 736, 543, 651, 698, 623, 721]  commits=1
+  [id 63053] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare hidden ptr @luaM_realloc_(ptr noundef, ptr noundef, i64 noundef, i64 noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+d
+  ... [+1,412 more chars]
+[titans] rows 5376-5408/8746 OK (40.8s)
+  gen tokens/row: [824, 659, 565, 850, 669, 726, 766, 720, 808, 721, 760, 895, 830, 728, 688, 728, 810, 628, 757, 872, 793, 566, 649, 711, 796, 685, 799, 709, 755, 810, 853, 780]  commits=1
+  [id 37658] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@stderr = external global ptr, align 8
+@blockAlign.track = external hidden global ptr, align 8
+@.str.8 = external hidden unnamed_addr c
+  ... [+1,791 more chars]
+[titans] rows 5408-5440/8746 OK (39.8s)
+  gen tokens/row: [766, 824, 795, 525, 514, 726, 798, 771, 621, 740, 748, 613, 773, 716, 563, 771, 820, 780, 699, 743, 735, 820, 867, 688, 690, 785, 772, 728, 608, 703, 832, 786]  commits=1
+  [id 107535] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@dictf = external hidden global ptr, align 8
+@stderr = external global ptr, align 8
+@.str.9 = external hidden unnamed_addr constant [16
+  ... [+1,847 more chars]
+[titans] rows 5440-5472/8746 OK (45.0s)
+  gen tokens/row: [771, 633, 839, 516, 836, 756, 488, 701, 767, 686, 752, 394, 797, 730, 788, 637, 474, 802, 784, 922, 744, 858, 775, 789, 715, 908, 799, 844, 770, 712, 826, 900]  commits=2
+  [id 7605] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare i32 @Lzma2Enc_SetProps(ptr noundef, ptr noundef) #0
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @Xz_Compress.
+  ... [+1,521 more chars]
+[titans] rows 5472-5504/8746 OK (42.1s)
+  gen tokens/row: [733, 872, 392, 813, 730, 778, 430, 744, 725, 745, 757, 735, 746, 878, 743, 630, 772, 746, 758, 746, 771, 772, 596, 736, 743, 750, 610, 738, 740, 807, 784, 849]  commits=1
+  [id 68559] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.SubImageContainer = type { ptr, [2 x ptr] }
+
+@listX = external global [6 x ptr], align 8
+@ref_pic1_sub = external global %struc
+  ... [+1,435 more chars]
+[titans] rows 5504-5536/8746 OK (41.1s)
+  gen tokens/row: [749, 794, 880, 856, 808, 630, 789, 647, 777, 765, 647, 791, 597, 767, 721, 755, 849, 619, 800, 649, 712, 772, 725, 901, 785, 658, 815, 854, 749, 775, 752, 791]  commits=1
+  [id 78953] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,837 more chars]
+[titans] rows 5536-5568/8746 OK (38.6s)
+  gen tokens/row: [770, 776, 782, 753, 645, 504, 740, 823, 796, 759, 763, 751, 524, 649, 725, 734, 806, 813, 781, 553, 597, 710, 638, 775, 684, 840, 789, 793, 706, 602, 748, 813]  commits=1
+  [id 63690] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.38 = external hidden unnamed_addr constant [1 x i8], align 1
+@.str.39 = external hidden unnamed_addr constant [8 x i8], align 1
+
+
+  ... [+1,597 more chars]
+[titans] rows 5568-5600/8746 OK (42.1s)
+  gen tokens/row: [706, 781, 909, 805, 759, 780, 902, 815, 773, 789, 840, 775, 782, 826, 820, 861, 860, 798, 750, 676, 689, 804, 814, 839, 644, 743, 647, 774, 644, 882, 861, 841]  commits=1
+  [id 53419] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden void @luaD_reallocCI(ptr noundef, i32 noundef) #0
+
+; Function Attrs: noinline nounwin
+  ... [+1,411 more chars]
+[titans] rows 5600-5632/8746 OK (42.7s)
+  gen tokens/row: [894, 788, 658, 782, 803, 812, 836, 925, 839, 664, 677, 799, 820, 879, 582, 713, 788, 783, 771, 865, 698, 850, 701, 735, 466, 492, 903, 607, 814, 570, 880, 811]  commits=1
+  [id 110229] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare i32 @wireestx(i32 noundef, i32 noundef, i32 noundef, double noundef) #0
+
+declare i32 @wireesty(i32 noundef, i32 noundef, i32 no
+  ... [+1,677 more chars]
+[titans] rows 5632-5664/8746 OK (49.3s)
+  gen tokens/row: [1020, 775, 493, 492, 755, 877, 474, 541, 491, 783, 520, 840, 855, 848, 475, 475, 474, 474, 709, 474, 737, 825, 810, 493, 466, 475, 476, 474, 710, 881, 476, 385]  commits=2
+  [id 81813] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare dso_local i32 @foo(ptr noundef, [2 x i64], ptr noundef, ptr noundef) #0
+
+; Function
+  ... [+1,997 more chars]
+[titans] rows 5664-5696/8746 OK (43.8s)
+  gen tokens/row: [474, 521, 521, 475, 808, 477, 476, 790, 671, 798, 916, 597, 870, 474, 654, 775, 821, 521, 710, 862, 905, 809, 946, 823, 829, 814, 745, 557, 704, 779, 726, 524]  commits=1
+  [id 110921] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_hold = external global ptr, align 8
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @BuildLines.extracted.64(ptr %.
+  ... [+892 more chars]
+[titans] rows 5696-5728/8746 OK (109.3s)
+  gen tokens/row: [767, 826, 720, 617, 487, 830, 782, 859, 844, 803, 745, 846, 693, 880, 758, 763, 558, 673, 732, 816, 421, 834, 717, 877, 853, 745, 847, 2048 NO-EOS, 826, 539, 784, 836]  commits=3
+  [id 807] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local ptr @tsearch(i32 noundef, ptr noundef) #0
+
+; Function Attrs: nounwind uwtable
+decl
+  ... [+1,716 more chars]
+[titans] rows 5728-5760/8746 OK (42.5s)
+  gen tokens/row: [748, 744, 739, 910, 792, 829, 811, 799, 797, 808, 813, 826, 861, 852, 710, 626, 693, 765, 766, 876, 780, 773, 817, 841, 764, 826, 770, 823, 664, 750, 783, 756]  commits=1
+  [id 59906] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden void @doemit(ptr noundef, i64 noundef, i64 noundef) #0
+
+; Function Attrs: noinline no
+  ... [+1,542 more chars]
+[titans] rows 5760-5792/8746 OK (42.1s)
+  gen tokens/row: [832, 880, 841, 831, 760, 913, 773, 852, 769, 706, 767, 798, 739, 749, 816, 805, 890, 792, 761, 707, 895, 677, 830, 616, 791, 707, 787, 707, 804, 807, 754, 548]  commits=1
+  [id 56916] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,994 more chars]
+[titans] rows 5792-5824/8746 OK (42.6s)
+  gen tokens/row: [800, 837, 843, 878, 708, 732, 899, 611, 778, 860, 699, 577, 847, 824, 765, 837, 786, 769, 770, 853, 714, 795, 714, 826, 868, 801, 789, 903, 784, 718, 818, 930]  commits=1
+  [id 1730] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,905 more chars]
+[titans] rows 5824-5856/8746 OK (43.5s)
+  gen tokens/row: [791, 816, 934, 777, 911, 741, 815, 859, 822, 929, 819, 565, 870, 772, 866, 900, 679, 820, 700, 535, 794, 785, 818, 901, 776, 636, 726, 868, 768, 785, 580, 652]  commits=1
+  [id 117251] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+1,946 more chars]
+[titans] rows 5856-5888/8746 OK (45.1s)
+  gen tokens/row: [720, 748, 792, 839, 848, 870, 769, 872, 856, 883, 611, 448, 743, 639, 872, 798, 825, 578, 825, 870, 927, 825, 853, 762, 839, 776, 783, 632, 789, 902, 841, 589]  commits=2
+  [id 112034] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local ptr @InsertObject(ptr noundef, ptr noundef, ptr noundef) #0
+
+; Function Attrs: noi
+  ... [+1,387 more chars]
+[titans] rows 5888-5920/8746 OK (45.7s)
+  gen tokens/row: [596, 856, 806, 382, 829, 781, 938, 847, 729, 851, 825, 816, 813, 835, 859, 837, 853, 732, 773, 788, 932, 826, 942, 595, 814, 699, 831, 774, 656, 844, 615, 823]  commits=2
+  [id 51146] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @start_pass_2_quant.extracted.11(ptr %v1, ptr %v2, i32 %v3, ptr %v4, ptr %
+  ... [+1,112 more chars]
+[titans] rows 5920-5952/8746 OK (46.8s)
+  gen tokens/row: [832, 643, 757, 643, 957, 825, 664, 905, 992, 879, 837, 606, 787, 723, 835, 998, 804, 476, 785, 852, 476, 477, 861, 799, 761, 805, 856, 811, 847, 850, 936, 828]  commits=1
+  [id 56082] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+declare i32 @cli_ac_scanbuff(ptr noundef, i32 noundef, ptr noundef, ptr noundef, ptr noundef, i8 noundef, i32 noundef, i32 noundef, i32
+  ... [+1,722 more chars]
+[titans] rows 5952-5984/8746 OK (43.8s)
+  gen tokens/row: [584, 542, 908, 662, 805, 785, 661, 595, 903, 474, 754, 837, 814, 841, 863, 783, 943, 892, 926, 476, 864, 817, 866, 804, 901, 743, 707, 747, 816, 867, 946, 857]  commits=1
+  [id 184] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+define dso_local void @foo(double noundef %v1) #0 {
+  %v2 = call double @llvm.fabs.f64(double %v1)
+ 
+  ... [+1,394 more chars]
+[titans] rows 5984-6016/8746 OK (47.9s)
+  gen tokens/row: [803, 811, 855, 839, 743, 632, 842, 832, 728, 373, 830, 871, 648, 939, 841, 853, 895, 857, 604, 494, 633, 606, 877, 837, 758, 977, 750, 778, 917, 814, 376, 871]  commits=2
+  [id 96641] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.443 = external hidden unnamed_addr constant [7 x i8], align 1
+@.str.444 = external hidden unnamed_addr constant [10 x i8], align 
+  ... [+1,913 more chars]
+[titans] rows 6016-6048/8746 OK (42.8s)
+  gen tokens/row: [843, 824, 823, 769, 799, 737, 915, 897, 807, 817, 776, 898, 854, 864, 791, 819, 823, 915, 893, 805, 826, 833, 877, 800, 921, 882, 807, 791, 812, 904, 819, 814]  commits=1
+  [id 60154] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.regmatch_t = type { i64, i64 }
+
+; Function Attrs: nounwind willreturn memory(read)
+declare i32 @memcmp(ptr noundef, ptr noundef
+  ... [+1,815 more chars]
+[titans] rows 6048-6080/8746 OK (49.4s)
+  gen tokens/row: [617, 994, 914, 838, 884, 837, 868, 879, 747, 918, 541, 380, 501, 867, 881, 621, 762, 900, 660, 828, 824, 713, 836, 937, 732, 544, 908, 767, 822, 987, 871, 864]  commits=2
+  [id 121501] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.config_s = type { i16, i16, i16, i16, ptr }
+
+@configuration_table = external hidden constant [10 x %struct.config_s], align 8
+
+
+  ... [+1,213 more chars]
+[titans] rows 6080-6112/8746 OK (48.2s)
+  gen tokens/row: [722, 867, 737, 819, 989, 441, 624, 903, 868, 739, 817, 923, 785, 881, 921, 673, 554, 845, 791, 916, 878, 901, 895, 947, 803, 780, 820, 675, 787, 949, 720, 900]  commits=2
+  [id 48915] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: inlinehint nounwind uwtable
+declare hidden i32 @emit_bits(ptr noundef, i32 noundef, i32 noundef) #0
+
+; Function Attrs
+  ... [+1,584 more chars]
+[titans] rows 6112-6144/8746 OK (49.6s)
+  gen tokens/row: [949, 915, 557, 750, 800, 854, 758, 841, 557, 827, 799, 820, 824, 571, 806, 804, 841, 814, 611, 693, 933, 906, 868, 619, 917, 936, 882, 788, 665, 835, 728, 1048]  commits=2
+  [id 16547] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.R = type { i32, i64 }
+
+@sR = external dso_local global %struct.R, align 8
+
+; Function Attrs: nounwind uwtable
+declare dso_local
+  ... [+2,049 more chars]
+[titans] rows 6144-6176/8746 OK (43.4s)
+  gen tokens/row: [831, 884, 843, 547, 879, 673, 835, 922, 665, 838, 868, 798, 694, 722, 878, 892, 780, 898, 785, 799, 813, 845, 926, 808, 782, 820, 804, 838, 696, 768, 836, 871]  commits=1
+  [id 119789] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.38 = external hidden unnamed_addr constant [4 x i8], align 1
+@.str.41 = external hidden unnamed_addr constant [11 x i8], align 1
+
+  ... [+2,026 more chars]
+[titans] rows 6176-6208/8746 OK (46.1s)
+  gen tokens/row: [831, 719, 794, 863, 849, 863, 865, 804, 764, 918, 852, 815, 661, 823, 842, 888, 797, 746, 854, 900, 782, 449, 386, 387, 922, 702, 850, 914, 867, 473, 474, 876]  commits=2
+  [id 2550] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@stderr = external global ptr, align 8
+@.str = external hidden unnamed_addr constant [24 x i8], align 1
+
+; Function Attrs: nounwind all
+  ... [+1,997 more chars]
+[titans] rows 6208-6240/8746 OK (53.1s)
+  gen tokens/row: [893, 474, 771, 875, 386, 701, 824, 821, 888, 816, 937, 1065, 799, 802, 987, 769, 871, 820, 796, 884, 854, 845, 554, 750, 384, 821, 554, 755, 852, 816, 776, 807]  commits=2
+  [id 2836] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,129 more chars]
+[titans] rows 6240-6272/8746 OK (45.0s)
+  gen tokens/row: [734, 878, 475, 850, 692, 652, 724, 821, 803, 909, 794, 815, 886, 799, 618, 922, 852, 734, 815, 881, 795, 930, 786, 890, 777, 868, 837, 777, 769, 962, 844, 836]  commits=1
+  [id 85789] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@rdopt = external dso_local global ptr, align 8
+@rec_mbY = external dso_local global [16 x [16 x i16]], align 2
+
+; Function Attrs: noca
+  ... [+1,633 more chars]
+[titans] rows 6272-6304/8746 OK (50.4s)
+  gen tokens/row: [657, 999, 926, 999, 757, 860, 777, 863, 387, 1001, 878, 878, 693, 939, 757, 637, 849, 903, 464, 873, 828, 917, 960, 727, 801, 1012, 640, 783, 863, 914, 870, 889]  commits=2
+  [id 49702] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden void @skip_input_data.extracted(ptr, ptr, ptr) #0
+
+; Function Attrs: noinlin
+  ... [+1,490 more chars]
+[titans] rows 6304-6336/8746 OK (43.6s)
+  gen tokens/row: [701, 684, 517, 712, 895, 818, 854, 892, 823, 867, 849, 521, 777, 819, 884, 790, 536, 864, 706, 706, 832, 825, 926, 678, 705, 820, 812, 842, 824, 757, 696, 822]  commits=1
+  [id 13617] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.anon.1 = type { i64, i32 }
+
+@d = external dso_local global %struct.anon.1, align 8
+
+; Function Attrs: nounwind uwtable
+declare 
+  ... [+1,567 more chars]
+[titans] rows 6336-6368/8746 OK (52.1s)
+  gen tokens/row: [696, 946, 860, 904, 824, 896, 827, 845, 803, 433, 805, 881, 873, 903, 849, 847, 884, 830, 718, 698, 720, 903, 880, 837, 652, 884, 768, 712, 1039, 998, 709, 726]  commits=2
+  [id 49241] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden void @jpeg_set_colorspace.extracted.20(ptr %v1, ptr %v2, ptr %.out) #0 {
+newF
+  ... [+1,288 more chars]
+[titans] rows 6368-6400/8746 OK (90.1s)
+  gen tokens/row: [513, 854, 950, 797, 864, 889, 851, 839, 504, 504, 504, 504, 775, 504, 680, 680, 859, 894, 917, 680, 750, 467, 538, 738, 506, 1036, 467, 467, 467, 1708, 601, 502]  commits=2
+  [id 73375] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind willreturn memory(none)
+declare ptr @__errno_location() #0
+
+; Function Attrs: noinline nounwind uwtable
+defi
+  ... [+1,120 more chars]
+[titans] rows 6400-6432/8746 OK (50.3s)
+  gen tokens/row: [845, 871, 517, 467, 505, 605, 689, 797, 962, 705, 864, 649, 949, 1032, 828, 850, 815, 851, 558, 557, 840, 832, 907, 828, 771, 836, 558, 771, 861, 808, 1003, 927]  commits=2
+  [id 105811] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,071 more chars]
+[titans] rows 6432-6464/8746 OK (45.8s)
+  gen tokens/row: [923, 500, 931, 558, 861, 559, 846, 836, 964, 540, 859, 853, 540, 921, 853, 502, 897, 744, 559, 502, 673, 828, 854, 501, 501, 564, 501, 750, 544, 544, 544, 544]  commits=1
+  [id 61995] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @maxOccupancy.extracted.extracted(ptr %v1, ptr %v2, ptr %v3) #0 {
+newFuncR
+  ... [+1,875 more chars]
+[titans] rows 6464-6496/8746 OK (46.4s)
+  gen tokens/row: [544, 566, 502, 540, 502, 566, 505, 566, 545, 501, 501, 544, 502, 545, 545, 502, 506, 552, 506, 505, 506, 505, 613, 892, 541, 958, 506, 545, 691, 505, 542, 468]  commits=1
+  [id 111627] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_res = external global ptr, align 8
+@zz_tmp = external global ptr, align 8
+
+; Function Attrs: noinline nounwind uwtable
+define hidde
+  ... [+1,058 more chars]
+[titans] rows 6496-6528/8746 OK (43.4s)
+  gen tokens/row: [763, 524, 911, 505, 832, 523, 544, 545, 543, 503, 567, 542, 545, 545, 936, 527, 545, 527, 505, 811, 566, 524, 545, 467, 572, 567, 509, 548, 772, 572, 569, 509]  commits=1
+  [id 98776] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.367 = external hidden unnamed_addr constant [48 x i8], align 1
+
+; Function Attrs: nounwind uwtable
+declare dso_local void @sqlite
+  ... [+1,696 more chars]
+[titans] rows 6528-6560/8746 OK (47.9s)
+  gen tokens/row: [932, 503, 527, 737, 931, 525, 472, 506, 800, 923, 873, 503, 507, 730, 548, 507, 472, 881, 864, 528, 472, 469, 776, 934, 586, 612, 547, 958, 788, 913, 862, 766]  commits=2
+  [id 30073] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,211 more chars]
+[titans] rows 6560-6592/8746 OK (47.5s)
+  gen tokens/row: [915, 910, 909, 819, 947, 473, 473, 528, 530, 629, 867, 695, 792, 758, 826, 650, 650, 902, 550, 469, 469, 550, 469, 469, 550, 550, 469, 893, 969, 551, 889, 890]  commits=2
+  [id 44067] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local i32 @arc_add(ptr noundef, double noundef, double noundef, double noundef, double n
+  ... [+2,038 more chars]
+[titans] rows 6592-6624/8746 OK (55.5s)
+  gen tokens/row: [941, 551, 916, 1046, 551, 1005, 551, 470, 470, 550, 469, 550, 917, 551, 550, 552, 511, 550, 1090, 550, 550, 470, 552, 551, 551, 552, 551, 552, 795, 550, 470, 469]  commits=2
+  [id 7024] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind willreturn memory(read)
+declare i64 @strlen(ptr noundef) #0
+
+declare ptr @Calignm1(...) #1
+
+; Function Attrs
+  ... [+2,016 more chars]
+[titans] rows 6624-6656/8746 OK (57.3s)
+  gen tokens/row: [551, 470, 470, 886, 551, 552, 470, 551, 551, 895, 471, 921, 551, 754, 925, 551, 552, 755, 471, 552, 895, 866, 1124, 874, 673, 907, 914, 826, 441, 471, 741, 901]  commits=2
+  [id 118429] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_hold = external global ptr, align 8
+@zz_res = external global ptr, align 8
+@zz_tmp = external global ptr, align 8
+
+; Function Attrs
+  ... [+1,093 more chars]
+[titans] rows 6656-6688/8746 OK (50.7s)
+  gen tokens/row: [853, 926, 930, 998, 676, 819, 908, 891, 907, 587, 928, 837, 910, 928, 711, 865, 582, 583, 996, 930, 837, 583, 583, 847, 1010, 824, 936, 861, 873, 871, 862, 1049]  commits=2
+  [id 21232] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,140 more chars]
+[titans] rows 6688-6720/8746 OK (49.9s)
+  gen tokens/row: [802, 947, 886, 925, 896, 928, 742, 775, 910, 868, 699, 920, 1003, 584, 888, 832, 501, 922, 784, 813, 720, 550, 752, 836, 1003, 520, 858, 705, 493, 829, 927, 816]  commits=2
+  [id 41497] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.22 = external hidden unnamed_addr constant [28 x i8], align 1
+
+declare void @TreeCCStreamPrint(ptr noundef, ptr noundef, ...) #0
+
+  ... [+1,649 more chars]
+[titans] rows 6720-6752/8746 OK (51.7s)
+  gen tokens/row: [575, 977, 873, 869, 934, 807, 992, 925, 872, 869, 921, 916, 498, 818, 888, 903, 843, 844, 876, 447, 699, 904, 1036, 819, 864, 852, 885, 819, 949, 901, 826, 859]  commits=2
+  [id 117792] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_hold = external global ptr, align 8
+@current_moment = external hidden global ptr, align 8
+@xx_link = external global ptr, align 8
+@
+  ... [+1,286 more chars]
+[titans] rows 6752-6784/8746 OK (54.9s)
+  gen tokens/row: [912, 759, 720, 498, 1089, 708, 565, 867, 829, 866, 842, 939, 917, 929, 541, 924, 886, 785, 851, 904, 887, 645, 812, 748, 958, 864, 874, 969, 928, 890, 935, 903]  commits=2
+  [id 90936] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.55 = external hidden unnamed_addr constant [7 x i8], align 1
+@.str.56 = external hidden unnamed_addr constant [8 x i8], align 1
+
+
+  ... [+2,007 more chars]
+[titans] rows 6784-6816/8746 OK (53.3s)
+  gen tokens/row: [854, 931, 761, 1065, 796, 568, 930, 761, 954, 921, 499, 910, 833, 972, 494, 908, 841, 770, 577, 793, 781, 920, 874, 1067, 894, 814, 861, 694, 584, 916, 852, 903]  commits=2
+  [id 22768] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.anon = type { double, double }
+
+@com = external dso_local global %struct.anon, align 8
+@single = external dso_local global doub
+  ... [+2,122 more chars]
+[titans] rows 6816-6848/8746 OK (52.9s)
+  gen tokens/row: [846, 847, 740, 892, 851, 785, 884, 880, 1072, 780, 885, 774, 866, 885, 859, 776, 905, 781, 903, 845, 572, 747, 848, 839, 725, 816, 926, 926, 933, 727, 938, 712]  commits=2
+  [id 95595] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i16 @analyzeAggregate.extracted.214.extracted(ptr %v1, ptr %v2, ptr %v3, ptr 
+  ... [+1,740 more chars]
+[titans] rows 6848-6880/8746 OK (52.3s)
+  gen tokens/row: [872, 910, 976, 895, 954, 733, 912, 923, 730, 996, 973, 973, 942, 709, 771, 651, 932, 902, 944, 1081, 788, 966, 896, 945, 612, 910, 661, 946, 877, 911, 760, 891]  commits=2
+  [id 1501] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@g_LargePageSize = external dso_local global i64, align 8
+
+; Function Attrs: nounwind uwtable
+declare dso_local i64 @largePageMinimum()
+  ... [+2,130 more chars]
+[titans] rows 6880-6912/8746 OK (55.6s)
+  gen tokens/row: [989, 976, 895, 695, 870, 675, 542, 885, 476, 1099, 809, 780, 853, 1001, 941, 879, 1007, 916, 445, 693, 844, 926, 843, 843, 844, 841, 537, 844, 847, 845, 833, 1082]  commits=2
+  [id 96045] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.223 = external hidden unnamed_addr constant [23 x i8], align 1
+
+; Function Attrs: nounwind uwtable
+declare hidden void @checkAppe
+  ... [+2,266 more chars]
+[titans] rows 6912-6944/8746 OK (48.4s)
+  gen tokens/row: [869, 675, 846, 846, 853, 870, 846, 816, 845, 909, 891, 847, 847, 844, 845, 846, 845, 984, 846, 846, 844, 848, 844, 847, 846, 456, 904, 848, 895, 845, 848, 1001]  commits=2
+  [id 58620] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.163 = external hidden unnamed_addr constant [23 x i8], align 1
+
+declare void @cli_dbgmsg(ptr noundef, ...) #0
+
+declare ptr @cli_c
+  ... [+1,879 more chars]
+[titans] rows 6944-6976/8746 OK (54.5s)
+  gen tokens/row: [780, 846, 848, 896, 847, 846, 848, 847, 985, 848, 846, 846, 934, 496, 848, 849, 820, 704, 847, 849, 848, 848, 849, 849, 849, 947, 849, 849, 848, 1097, 848, 901]  commits=2
+  [id 52884] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.lua_TValue = type { %union.Value, i32 }
+%union.Value = type { ptr }
+
+; Function Attrs: nocallback nofree nosync nounwind willre
+  ... [+1,831 more chars]
+[titans] rows 6976-7008/8746 OK (52.9s)
+  gen tokens/row: [850, 853, 720, 849, 848, 848, 848, 849, 1100, 849, 920, 849, 948, 701, 967, 849, 986, 850, 850, 849, 849, 849, 946, 851, 914, 851, 850, 813, 848, 850, 897, 848]  commits=2
+  [id 27150] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.23 = external hidden unnamed_addr constant [53 x i8], align 1
+@.str.27 = external hidden unnamed_addr constant [65 x i8], align 1
+  ... [+2,146 more chars]
+[titans] rows 7008-7040/8746 OK (54.0s)
+  gen tokens/row: [850, 802, 947, 849, 849, 911, 849, 849, 851, 1107, 850, 850, 849, 949, 848, 850, 853, 865, 851, 849, 851, 849, 863, 851, 864, 851, 864, 815, 850, 865, 866, 1097]  commits=2
+  [id 26016] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.111 = external hidden unnamed_addr constant [83 x i8], align 1
+@.str.171 = external hidden unnamed_addr constant [54 x i8], align
+  ... [+2,159 more chars]
+[titans] rows 7040-7072/8746 OK (44.8s)
+  gen tokens/row: [914, 863, 850, 766, 865, 620, 863, 851, 851, 851, 883, 864, 767, 885, 866, 864, 852, 938, 866, 791, 867, 950, 852, 918, 866, 866, 866, 881, 916, 931, 883, 867]  commits=1
+  [id 93134] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local i64 @c_sxhash(ptr noundef, i64 noundef) #0
+
+; Function Attrs: noinline nounwind uw
+  ... [+1,948 more chars]
+[titans] rows 7072-7104/8746 OK (50.1s)
+  gen tokens/row: [886, 865, 865, 865, 503, 730, 922, 887, 870, 865, 854, 866, 895, 962, 884, 892, 962, 893, 935, 865, 867, 902, 881, 866, 867, 869, 897, 867, 867, 986, 948, 888]  commits=2
+  [id 26264] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.126 = external hidden unnamed_addr constant [133 x i8], align 1
+@.str.174 = external hidden unnamed_addr constant [54 x i8], alig
+  ... [+2,172 more chars]
+[titans] rows 7104-7136/8746 OK (64.0s)
+  gen tokens/row: [870, 867, 730, 887, 868, 925, 934, 895, 780, 869, 833, 885, 942, 997, 997, 850, 930, 1022, 892, 939, 796, 857, 879, 1256, 792, 1168, 853, 955, 913, 821, 836, 1002]  commits=2
+  [id 26649] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.168 = external hidden unnamed_addr constant [123 x i8], align 1
+@.str.174 = external hidden unnamed_addr constant [54 x i8], alig
+  ... [+2,170 more chars]
+[titans] rows 7136-7168/8746 OK (55.0s)
+  gen tokens/row: [947, 1070, 796, 903, 893, 603, 1073, 900, 1023, 904, 878, 915, 968, 962, 932, 957, 942, 904, 922, 593, 776, 1006, 967, 1010, 955, 789, 977, 894, 901, 960, 985, 865]  commits=2
+  [id 100558] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare hidden i32 @checkColumnOverLap(ptr noundef, ptr noundef) #0
+
+; Function Attrs: noinline noun
+  ... [+2,038 more chars]
+[titans] rows 7168-7200/8746 OK (56.6s)
+  gen tokens/row: [1083, 873, 969, 962, 988, 962, 928, 771, 737, 996, 850, 912, 865, 857, 651, 1043, 998, 936, 850, 1122, 714, 931, 958, 759, 966, 1072, 958, 969, 939, 879, 958, 845]  commits=2
+  [id 69821] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @getdiaminofreq_part.extracted.extracted(ptr %v1, ptr %v2, ptr %v3, ptr %v
+  ... [+2,181 more chars]
+[titans] rows 7200-7232/8746 OK (56.9s)
+  gen tokens/row: [698, 925, 861, 726, 966, 994, 598, 790, 913, 934, 940, 753, 912, 616, 952, 946, 843, 1095, 1021, 888, 675, 906, 941, 876, 895, 935, 956, 970, 1119, 837, 970, 1006]  commits=2
+  [id 114610] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@zz_lengths = external global [0 x i8], align 1
+@zz_size = external global i32, align 4
+@.str.5 = external hidden unnamed_addr constant
+  ... [+1,595 more chars]
+[titans] rows 7232-7264/8746 OK (59.9s)
+  gen tokens/row: [1133, 894, 945, 892, 987, 1002, 1007, 997, 920, 852, 977, 988, 1009, 959, 972, 818, 529, 960, 984, 1122, 1173, 966, 856, 1080, 827, 876, 873, 898, 996, 692, 889, 875]  commits=2
+  [id 67263] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@src_line = external hidden global ptr, align 8
+@ref_line = external hidden global ptr, align 8
+
+; Function Attrs: noinline nounwind uw
+  ... [+2,202 more chars]
+[titans] rows 7264-7296/8746 OK (59.1s)
+  gen tokens/row: [1070, 627, 940, 874, 926, 876, 706, 991, 937, 1032, 673, 1017, 980, 876, 918, 992, 838, 953, 1003, 862, 498, 948, 937, 702, 661, 991, 1078, 852, 997, 793, 997, 1146]  commits=2
+  [id 58768] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@cli_leavetemps_flag = external global i8, align 1
+@.str.213 = external hidden unnamed_addr constant [53 x i8], align 1
+@.str.214 = ext
+  ... [+2,344 more chars]
+[titans] rows 7296-7328/8746 OK (59.3s)
+  gen tokens/row: [959, 1144, 750, 1098, 459, 934, 903, 968, 533, 847, 981, 1013, 934, 1014, 1079, 924, 969, 502, 852, 892, 1044, 982, 962, 871, 986, 1068, 865, 952, 968, 845, 954, 1008]  commits=2
+  [id 73068] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,397 more chars]
+[titans] rows 7328-7360/8746 OK (65.6s)
+  gen tokens/row: [864, 1008, 963, 790, 1247, 1033, 1041, 573, 1267, 1015, 995, 1014, 942, 878, 719, 964, 893, 1008, 992, 642, 815, 943, 547, 966, 916, 972, 663, 1114, 993, 993, 966, 625]  commits=2
+  [id 49093] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,213 more chars]
+[titans] rows 7360-7392/8746 OK (59.7s)
+  gen tokens/row: [999, 856, 970, 970, 1056, 1158, 823, 935, 456, 1041, 956, 977, 993, 491, 900, 934, 815, 968, 982, 903, 930, 1022, 1001, 728, 954, 983, 932, 775, 738, 683, 1033, 852]  commits=2
+  [id 10715] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@a = external hidden constant [2 x [3 x [9 x i8]]], align 1
+@.str = external hidden unnamed_addr constant [26 x i8], align 1
+@.str.21 =
+  ... [+2,294 more chars]
+[titans] rows 7392-7424/8746 OK (65.0s)
+  gen tokens/row: [695, 1239, 1000, 969, 1005, 910, 917, 904, 721, 975, 988, 1241, 985, 739, 977, 461, 1066, 1035, 951, 948, 691, 592, 794, 989, 1066, 702, 1013, 935, 972, 468, 764, 924]  commits=2
+  [id 36865] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.decoded_picture_buffer = type { ptr, ptr, ptr, i32, i32, i32, i32, i32, i32, i32, i32, ptr }
+
+@img = external global ptr, align
+  ... [+1,399 more chars]
+[titans] rows 7424-7456/8746 OK (62.0s)
+  gen tokens/row: [926, 1033, 1030, 520, 1026, 571, 672, 531, 894, 843, 963, 951, 942, 970, 948, 882, 578, 959, 910, 1199, 857, 774, 939, 1024, 997, 968, 1104, 979, 922, 972, 915, 948]  commits=2
+  [id 37493] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@xpatterns = external hidden global ptr, align 8
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwri
+  ... [+2,420 more chars]
+[titans] rows 7456-7488/8746 OK (58.4s)
+  gen tokens/row: [786, 1033, 932, 958, 1079, 792, 996, 937, 937, 1080, 899, 1053, 1117, 1079, 1064, 956, 765, 1134, 915, 961, 613, 611, 947, 945, 674, 570, 785, 602, 1103, 717, 463, 1072]  commits=2
+  [id 105501] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.gr_info_ss = type { %struct.gr_info }
+%struct.gr_info = type { i32, i32, i32, i32, i32, i32, i32, i32, [3 x i32], [3 x i32], i3
+  ... [+1,525 more chars]
+[titans] rows 7488-7520/8746 OK (62.2s)
+  gen tokens/row: [971, 512, 932, 999, 973, 1000, 958, 979, 1176, 639, 1192, 1035, 1079, 934, 1014, 1019, 977, 971, 984, 993, 707, 1021, 905, 1084, 1039, 1022, 1018, 1080, 904, 1022, 910, 1006]  commits=2
+  [id 42262] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden void @Decode_MPEG2_Non_Intra_Block.extracted.27(ptr, ptr, ptr, ptr) #0
+
+; Fu
+  ... [+2,401 more chars]
+[titans] rows 7520-7552/8746 OK (50.3s)
+  gen tokens/row: [864, 905, 903, 923, 975, 769, 719, 987, 1039, 904, 908, 907, 903, 981, 965, 908, 964, 907, 1003, 1012, 906, 907, 907, 905, 907, 910, 907, 908, 908, 741, 909, 996]  commits=2
+  [id 66792] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.decoded_picture_buffer = type { ptr, ptr, ptr, i32, i32, i32, i32, i32, i32, i32, ptr }
+
+@dpb = external dso_local global %stru
+  ... [+1,887 more chars]
+[titans] rows 7552-7584/8746 OK (54.2s)
+  gen tokens/row: [907, 908, 904, 966, 906, 906, 966, 910, 909, 998, 909, 967, 1125, 1066, 909, 909, 908, 909, 906, 908, 909, 910, 968, 968, 1037, 908, 909, 909, 1012, 910, 910, 911]  commits=2
+  [id 26840] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.23 = external hidden unnamed_addr constant [53 x i8], align 1
+@.str.97 = external hidden unnamed_addr constant [87 x i8], align 1
+  ... [+2,275 more chars]
+[titans] rows 7584-7616/8746 OK (51.2s)
+  gen tokens/row: [910, 968, 911, 910, 976, 909, 910, 911, 908, 897, 966, 933, 910, 910, 911, 910, 912, 910, 552, 912, 911, 969, 952, 911, 911, 912, 911, 954, 910, 1003, 952, 911]  commits=2
+  [id 25983] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.61 = external hidden unnamed_addr constant [83 x i8], align 1
+@.str.171 = external hidden unnamed_addr constant [54 x i8], align 
+  ... [+2,282 more chars]
+[titans] rows 7616-7648/8746 OK (50.2s)
+  gen tokens/row: [935, 815, 935, 953, 935, 1021, 913, 933, 910, 934, 934, 935, 951, 935, 963, 911, 970, 912, 934, 975, 912, 912, 912, 935, 951, 912, 952, 913, 985, 1037, 936, 913]  commits=2
+  [id 28429] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.160 = external hidden unnamed_addr constant [101 x i8], align 1
+@.str.174 = external hidden unnamed_addr constant [54 x i8], alig
+  ... [+2,286 more chars]
+[titans] rows 7648-7680/8746 OK (61.5s)
+  gen tokens/row: [934, 947, 933, 954, 937, 934, 1021, 912, 935, 935, 913, 935, 936, 1039, 996, 956, 935, 1038, 970, 976, 936, 934, 1038, 914, 953, 934, 936, 1157, 1023, 1022, 1218, 1022]  commits=2
+  [id 25182] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.109 = external hidden unnamed_addr constant [89 x i8], align 1
+@.str.174 = external hidden unnamed_addr constant [54 x i8], align
+  ... [+2,287 more chars]
+[titans] rows 7680-7712/8746 OK (63.5s)
+  gen tokens/row: [1024, 920, 955, 1020, 937, 937, 1104, 982, 1002, 904, 780, 587, 520, 996, 738, 1010, 1036, 973, 1180, 1061, 898, 1018, 961, 939, 1085, 788, 682, 969, 1135, 1205, 1148, 1022]  commits=2
+  [id 27290] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.58 = external hidden unnamed_addr constant [161 x i8], align 1
+@.str.174 = external hidden unnamed_addr constant [54 x i8], align
+  ... [+2,476 more chars]
+[titans] rows 7712-7744/8746 OK (58.5s)
+  gen tokens/row: [1109, 1015, 960, 1034, 899, 947, 1047, 1030, 1018, 932, 698, 553, 1005, 1026, 1018, 767, 758, 981, 983, 1030, 842, 1125, 1085, 1044, 892, 1049, 998, 1036, 685, 1031, 808, 1058]  commits=2
+  [id 87567] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,571 more chars]
+[titans] rows 7744-7776/8746 OK (65.5s)
+  gen tokens/row: [1144, 1108, 1103, 662, 1054, 620, 884, 1106, 902, 957, 1084, 941, 1021, 1021, 1239, 999, 986, 864, 983, 836, 1030, 1069, 733, 1143, 566, 1012, 1105, 975, 903, 688, 821, 1025]  commits=2
+  [id 89465] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden void @hypre_SemiRestrict.extracted.1(ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr,
+  ... [+2,294 more chars]
+[titans] rows 7776-7808/8746 OK (67.9s)
+  gen tokens/row: [1090, 1193, 1174, 648, 842, 1041, 1018, 1045, 734, 1012, 655, 845, 814, 1099, 515, 660, 902, 1218, 982, 1126, 750, 582, 1020, 975, 1047, 1273, 960, 779, 1011, 707, 982, 1123]  commits=2
+  [id 77932] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@pattern = external dso_local global [17 x ptr], align 8
+@settings = external dso_local global [17 x i32], align 4
+
+; Function Attrs: n
+  ... [+2,556 more chars]
+[titans] rows 7808-7840/8746 OK (116.3s)
+  gen tokens/row: [995, 786, 471, 878, 878, 1068, 745, 1014, 960, 1101, 597, 908, 550, 1102, 1305, 1089, 888, 935, 2048 NO-EOS, 933, 975, 873, 1014, 959, 1385, 990, 1034, 1056, 964, 1391, 1182, 697]  commits=3
+  [id 84561] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare hidden i1 @rc_init_seq.extracted.19(ptr, double, ptr, ptr, ptr, ptr) #0
+
+; Function
+  ... [+2,528 more chars]
+[titans] rows 7840-7872/8746 OK (70.9s)
+  gen tokens/row: [962, 667, 1042, 1125, 963, 931, 1112, 1027, 1064, 1238, 1213, 1017, 1064, 1251, 1313, 989, 1287, 800, 1068, 1094, 1078, 973, 1073, 1115, 760, 1243, 839, 1076, 1006, 929, 923, 671]  commits=2
+  [id 82145] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+declare dso_local void @bar(ptr noundef) #0
+
+; Function Attrs: nocallback nofree nosync nou
+  ... [+2,410 more chars]
+[titans] rows 7872-7904/8746 OK (70.4s)
+  gen tokens/row: [1066, 877, 1051, 1068, 992, 645, 1055, 1009, 584, 1037, 1060, 1047, 1297, 1258, 1155, 1038, 1046, 1091, 595, 995, 961, 816, 1029, 1025, 1041, 1102, 776, 539, 1135, 951, 1098, 1113]  commits=2
+  [id 55336] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%union.anon.0 = type { double }
+%struct.LAME = type { i32, i32, [17 x i32] }
+
+; Function Attrs: nocallback nofree nosync nounwind willr
+  ... [+2,359 more chars]
+[titans] rows 7904-7936/8746 OK (72.4s)
+  gen tokens/row: [987, 940, 1084, 1149, 973, 1281, 698, 1089, 1027, 1125, 1035, 991, 1102, 1334, 570, 1117, 715, 842, 1172, 1009, 717, 1099, 1074, 1092, 1069, 1022, 858, 1001, 680, 626, 1011, 1005]  commits=2
+  [id 53118] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,637 more chars]
+[titans] rows 7936-7968/8746 OK (73.9s)
+  gen tokens/row: [1017, 593, 1018, 1025, 1009, 1214, 1188, 1029, 821, 1098, 1128, 1102, 931, 665, 895, 920, 1135, 995, 1042, 1100, 1156, 618, 999, 1183, 1011, 1044, 1244, 1369, 1089, 1062, 1252, 1264]  commits=2
+  [id 41688] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.35 = external hidden unnamed_addr constant [54 x i8], align 1
+
+declare void @TreeCCStreamPrint(ptr noundef, ptr noundef, ...) #0
+
+  ... [+2,326 more chars]
+[titans] rows 7968-8000/8746 OK (65.6s)
+  gen tokens/row: [687, 1145, 927, 1075, 758, 1226, 834, 934, 708, 1087, 1228, 1013, 906, 1105, 1040, 607, 1027, 637, 883, 795, 885, 797, 989, 1102, 939, 1125, 953, 1088, 1020, 652, 953, 748]  commits=2
+  [id 74443] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nounwind uwtable
+declare dso_local i64 @oggpack_read(ptr noundef, i32 noundef) #0
+
+; Function Attrs: noinline nounwin
+  ... [+1,405 more chars]
+[titans] rows 8000-8032/8746 OK (66.7s)
+  gen tokens/row: [1070, 1070, 1140, 931, 1088, 1046, 1024, 1101, 1058, 1084, 1107, 848, 1068, 1085, 1038, 1146, 1172, 1124, 819, 825, 1205, 727, 871, 1210, 815, 1101, 656, 1044, 1218, 905, 1240, 1019]  commits=2
+  [id 107356] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,732 more chars]
+[titans] rows 8032-8064/8746 OK (72.0s)
+  gen tokens/row: [1055, 495, 1113, 1139, 1107, 793, 1014, 1041, 978, 1076, 1193, 563, 1253, 1065, 1149, 962, 787, 1082, 1131, 995, 1313, 637, 1033, 1124, 1071, 1049, 1263, 1076, 1262, 1163, 1262, 870]  commits=2
+  [id 106662] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.stat = type { i64, i64, i32, i32, i32, i32, i64, i64, i64, i32, i32, i64, %struct.timespec, %struct.timespec, %struct.timespec,
+  ... [+2,560 more chars]
+[titans] rows 8064-8096/8746 OK (80.4s)
+  gen tokens/row: [1093, 1468, 1070, 1183, 1137, 668, 1195, 1104, 1052, 1146, 1022, 1111, 790, 1159, 1061, 1275, 1046, 1141, 1066, 1064, 721, 1253, 1317, 648, 1025, 1130, 664, 750, 1052, 1060, 982, 1054]  commits=3
+  [id 33812] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+2,849 more chars]
+[titans] rows 8096-8128/8746 OK (72.9s)
+  gen tokens/row: [1115, 925, 1133, 1069, 1098, 1063, 1005, 1172, 885, 1060, 1122, 1217, 1204, 882, 1101, 836, 1089, 1093, 1081, 1014, 1061, 935, 1092, 1198, 1137, 805, 1167, 1073, 1257, 968, 1340, 1345]  commits=2
+  [id 7738] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.__va_list = type { ptr, ptr, ptr, i32, i32 }
+
+; Function Attrs: nounwind uwtable
+define dso_local void @test(i32 noundef %v1, .
+  ... [+2,819 more chars]
+[titans] rows 8128-8160/8746 OK (119.3s)
+  gen tokens/row: [588, 2048 NO-EOS, 1033, 1182, 986, 828, 868, 1467, 675, 1113, 1133, 1116, 1132, 1345, 1184, 1163, 1114, 1085, 920, 804, 1061, 1380, 1150, 781, 1212, 1222, 805, 1127, 1011, 1115, 1126, 1238]  commits=3
+  [id 70563] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@img = external global ptr, align 8
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @init_enc_mb_params.extracted.11(ptr 
+  ... [+1,124 more chars]
+[titans] rows 8160-8192/8746 OK (83.6s)
+  gen tokens/row: [913, 1161, 1067, 1038, 1157, 1277, 1181, 1135, 1108, 1206, 677, 1495, 1058, 1166, 1081, 1053, 1210, 897, 1228, 1138, 718, 1096, 1189, 1415, 1241, 1155, 886, 1237, 1125, 1176, 1417, 1214]  commits=3
+  [id 113339] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.19 = external hidden unnamed_addr constant [40 x i8], align 1
+@.str.20 = external hidden unnamed_addr constant [32 x i8], align 1
+  ... [+1,864 more chars]
+[titans] rows 8192-8224/8746 OK (79.5s)
+  gen tokens/row: [1159, 1144, 1097, 1425, 1401, 1086, 1228, 1027, 892, 1275, 772, 1162, 1122, 739, 951, 1278, 1094, 1249, 764, 1207, 764, 1131, 1103, 839, 1185, 1326, 1036, 1219, 1199, 971, 1252, 1242]  commits=3
+  [id 65412] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@stderr = external global ptr, align 8
+@.str.3 = external hidden unnamed_addr constant [34 x i8], align 1
+@.str.4 = external hidden unn
+  ... [+2,960 more chars]
+[titans] rows 8224-8256/8746 OK (86.8s)
+  gen tokens/row: [689, 1174, 1523, 859, 773, 768, 666, 1147, 1135, 728, 1194, 581, 1044, 1379, 1272, 1180, 1117, 859, 859, 839, 1372, 1044, 1142, 1221, 1413, 1420, 1096, 862, 1323, 1108, 1175, 923]  commits=3
+  [id 54574] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@input = external dso_local global ptr, align 8
+@pixel_map = external dso_local global ptr, align 8
+@refresh_map = external dso_local g
+  ... [+1,549 more chars]
+[titans] rows 8256-8288/8746 OK (77.7s)
+  gen tokens/row: [1301, 1192, 747, 1209, 1110, 771, 917, 1250, 1183, 866, 1205, 1348, 1144, 1118, 1375, 1220, 927, 1122, 1261, 1358, 1304, 1195, 1199, 992, 1222, 1357, 1348, 754, 1181, 1123, 1267, 722]  commits=3
+  [id 33617] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+%struct.cube_struct = type { i32, i32, i32, ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, ptr, i32, i32, ptr, i32, i32 }
+
+@cube = e
+  ... [+2,856 more chars]
+[titans] rows 8288-8320/8746 OK (90.4s)
+  gen tokens/row: [928, 1257, 1146, 1165, 1344, 783, 1412, 1159, 1283, 1215, 1457, 811, 1325, 1441, 1184, 1432, 1245, 1232, 1575, 1110, 1323, 938, 1401, 1335, 1367, 1452, 1194, 1224, 1238, 607, 1340, 800]  commits=3
+  [id 110552] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.4 = external hidden unnamed_addr constant [2 x i8], align 1
+@.str.81 = external hidden unnamed_addr constant [26 x i8], align 1
+@
+  ... [+1,961 more chars]
+[titans] rows 8320-8352/8746 OK (97.2s)
+  gen tokens/row: [1580, 1268, 1133, 774, 1240, 1221, 1186, 1324, 906, 1323, 1193, 1301, 706, 1348, 1449, 1662, 1182, 1193, 1371, 1290, 1248, 1173, 1220, 953, 675, 1386, 1016, 1187, 1373, 1221, 1236, 1325]  commits=3
+  [id 67125] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@byte_abs = external global ptr, align 8
+@src_line = external hidden global ptr, align 8
+@ref2_line = external hidden global ptr, align
+  ... [+3,043 more chars]
+[titans] rows 8352-8384/8746 OK (91.6s)
+  gen tokens/row: [994, 910, 1472, 946, 1212, 850, 1239, 653, 1109, 1562, 870, 757, 1321, 652, 1064, 933, 757, 828, 1484, 1392, 1558, 1310, 1324, 1394, 379, 1379, 1257, 1326, 974, 1407, 1319, 1293]  commits=3
+  [id 11991] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@img = external global ptr, align 8
+
+declare void @getLuma4x4Neighbour(i32 noundef, i32 noundef, i32 noundef, ptr noundef) #0
+
+; Functi
+  ... [+1,994 more chars]
+[titans] rows 8384-8416/8746 OK (99.2s)
+  gen tokens/row: [1655, 1165, 1559, 1361, 1158, 1241, 1197, 1388, 1242, 1575, 1207, 1421, 1349, 1213, 907, 1489, 1311, 863, 1320, 1495, 1112, 1408, 1561, 1561, 903, 1166, 1225, 995, 1307, 1488, 1273, 1370]  commits=3
+  [id 6583] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@index_of = external hidden global [256 x i32], align 4
+@alpha_to = external hidden global [256 x i32], align 4
+
+; Function Attrs: noin
+  ... [+3,101 more chars]
+[titans] rows 8416-8448/8746 OK (96.8s)
+  gen tokens/row: [1378, 1429, 1361, 1318, 1380, 1381, 1197, 1574, 1058, 1166, 1367, 1268, 1304, 895, 1357, 1435, 1388, 1459, 1410, 1425, 1213, 1274, 1384, 1415, 1399, 1215, 1391, 844, 1389, 825, 1334, 1407]  commits=3
+  [id 27730] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.68 = external hidden unnamed_addr constant [89 x i8], align 1
+@.str.77 = external hidden unnamed_addr constant [77 x i8], align 1
+  ... [+3,470 more chars]
+[titans] rows 8448-8480/8746 OK (112.9s)
+  gen tokens/row: [1388, 1401, 415, 1393, 1082, 1396, 1384, 1511, 1658, 1661, 892, 1327, 1409, 1673, 1325, 1036, 1756, 1394, 1149, 1257, 1456, 1829, 923, 1349, 1634, 1583, 1418, 1417, 1418, 1693, 781, 1356]  commits=3
+  [id 25225] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.59 = external hidden unnamed_addr constant [75 x i8], align 1
+@.str.95 = external hidden unnamed_addr constant [93 x i8], align 1
+  ... [+3,548 more chars]
+[titans] rows 8480-8512/8746 OK (104.8s)
+  gen tokens/row: [1367, 1348, 1007, 1364, 1352, 1365, 1366, 1353, 1590, 964, 1738, 1354, 1342, 1403, 1462, 1349, 1356, 1301, 1351, 1352, 1373, 1451, 946, 1663, 1454, 1423, 1126, 1396, 1385, 1435, 1435, 437]  commits=3
+  [id 29924] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+3,392 more chars]
+[titans] rows 8512-8544/8746 OK (94.0s)
+  gen tokens/row: [1356, 1455, 1347, 1348, 1365, 1365, 1354, 1341, 1436, 1382, 1416, 1395, 1385, 1396, 1397, 1358, 1570, 1387, 1389, 1375, 1401, 956, 1381, 856, 1362, 1362, 1385, 1386, 1387, 1385, 1587, 1366]  commits=3
+  [id 25955] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.35 = external hidden unnamed_addr constant [71 x i8], align 1
+@.str.38 = external hidden unnamed_addr constant [61 x i8], align 1
+  ... [+3,614 more chars]
+[titans] rows 8544-8576/8746 OK (121.1s)
+  gen tokens/row: [1934, 1176, 1363, 1469, 1205, 1381, 1354, 1427, 1354, 1417, 1418, 899, 788, 1119, 1534, 1345, 1641, 1468, 1396, 1379, 1436, 1408, 1590, 1590, 1415, 547, 1599, 1388, 1280, 1676, 1520, 1337]  commits=3
+  [id 38010] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: noinline nounwind uwtable
+define hidden i1 @makewt.extracted.extracted(ptr %v1, ptr %v2, ptr %v3, ptr %v4, ptr %v5, p
+  ... [+3,582 more chars]
+[titans] rows 8576-8608/8746 OK (117.2s)
+  gen tokens/row: [1337, 1400, 1401, 1406, 1466, 1471, 1353, 1471, 1559, 1517, 987, 1346, 1580, 1746, 1690, 1889, 1460, 564, 1271, 1344, 1469, 1379, 1769, 1877, 1560, 926, 1609, 1370, 1452, 1896, 1261, 1505]  commits=3
+  [id 87883] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+3,758 more chars]
+[titans] rows 8608-8640/8746 OK (113.5s)
+  gen tokens/row: [1613, 1550, 1346, 1857, 1477, 1448, 1607, 1664, 1706, 1422, 1487, 1635, 1612, 1486, 1538, 1597, 1513, 1434, 1627, 1792, 1655, 1398, 1365, 621, 643, 1355, 1539, 1536, 1630, 1346, 1578, 1003]  commits=3
+  [id 24048] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@yysbuf = external dso_local global [8192 x i8], align 1
+@yysptr = external dso_local global ptr, align 8
+
+; Function Attrs: nocallback
+  ... [+4,086 more chars]
+[titans] rows 8640-8672/8746 OK (113.3s)
+  gen tokens/row: [1653, 714, 1411, 1628, 1639, 1714, 1203, 1391, 1685, 648, 1726, 1678, 1564, 629, 1604, 1725, 1466, 1648, 1791, 1504, 1829, 1730, 1328, 1725, 1727, 1498, 1559, 1630, 1611, 1819, 1783, 1736]  commits=3
+  [id 58983] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.21 = external hidden unnamed_addr constant [67 x i8], align 1
+@.str.22 = external hidden unnamed_addr constant [160 x i8], align 
+  ... [+4,034 more chars]
+[titans] rows 8672-8704/8746 OK (128.3s)
+  gen tokens/row: [643, 1572, 1545, 1782, 1474, 1005, 1996, 722, 1467, 1750, 1224, 1884, 1518, 1707, 1707, 1497, 1721, 1777, 1392, 1706, 1583, 1848, 1708, 1852, 2030, 1604, 1592, 1338, 1835, 1753, 1945, 1306]  commits=3
+  [id 4686] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.memcpy.p0.p0.i64(ptr noalias write
+  ... [+1,372 more chars]
+[titans] rows 8704-8736/8746 OK (129.9s)
+  gen tokens/row: [1559, 2018, 1923, 1829, 1996, 1711, 1893, 1829, 1942, 1534, 1810, 1830, 1799, 1734, 2048 NO-EOS, 1736, 1686, 1815, 1956, 1898, 1813, 2048 NO-EOS, 1859, 1965, 1946, 1818, 1872, 1966, 1872, 1956, 1721, 1914]  commits=4
+  [id 53844] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+@.str.148 = external hidden unnamed_addr constant [31 x i8], align 1
+@.str.149 = external hidden unnamed_addr constant [26 x i8], align
+  ... [+3,537 more chars]
+[titans] rows 8736-8746/8746 OK (88.4s)
+  gen tokens/row: [1999, 1997, 2036, 1988, 1761, 2042, 1821, 2019, 1916, 1905]  commits=3
+  [id 100206] <answer>target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+target triple = "aarch64-unknown-linux-gnu"
+
+; Function Attrs: nocallback nofree nosync nounwind willreturn memory(argmem: readwrite)
+declare void @llvm.lifetime.start.p0(i64 immar
+  ... [+5,209 more chars]
+[titans] done -> /workspace/eval_v2/titans_clean_test_outputs.csv
+[titans] generated 8,746 rows in 11624.7s (0.752 rows/s at batch_size=32); 0 skipped by resume
+
+==============================================================
+SUMMARY  arm=titans  /workspace/eval_v2/titans_clean_test_outputs.csv
+  rows_scored                      8746
+  rows_errored                     0
+  eos_termination_rate             0.9993
+  answer_tag_rate                  0.9993
+  median_out_over_label_tokens     1.0079
+  p90_out_over_label_tokens        1.0147
+  exact_match                      0.8293
+  zero_commit_row_rate             0.1098
+  (exact_match is indicative -- <answer> stripped, whitespace-trimmed;
+   the Alive2 / official scorers are the real number.)
+==============================================================
+=== Tue Aug  4 19:19:45 UTC 2026 INFER_EXIT=0 ===
+total 70728
+drwxrwxrwx 2 root root  2006429 Aug  4 16:05 .
+drwxrwxrwx 6 root root  3004296 Aug  4 19:19 ..
+-rw-rw-rw- 1 root root 67411682 Aug  4 19:19 titans_clean_test_outputs.csv
+-rw-rw-rw- 1 root root     1936 Aug  4 19:19 titans_clean_test_outputs.manifest.json

@@ -1,0 +1,56 @@
+{
+  "arm": "titans",
+  "checkpoint_path": "/workspace/titans_fp32",
+  "checkpoint_sha256": {
+    "model-00001-of-00002.safetensors": "be6f888d4cf6f6e1749d8d9b7f7f52b939164c99d4e03496685c3b24006af603",
+    "model-00002-of-00002.safetensors": "dd7300aab14e1409288fc6d4d20417c257fae45a7ca23b3e712528bafb8b0652",
+    "training_args.bin": "56af470b9e2095fe23d2152c764876db1a6ee0d6e50c8796dbbab8032e446ed7"
+  },
+  "dataset_csv": "/workspace/data/clean_test.csv",
+  "dataset_sha256": "01c706db10d3b3efa7c7fd4a9fb4f4350b7719ef82fb64d4b204dc373da56a94",
+  "output_csv": "/workspace/eval/titans_clean_test_outputs.csv",
+  "num_examples": 0,
+  "comparability_fingerprint": "9617427e010e5177",
+  "comparability_fields": {
+    "model_name": "Qwen/Qwen2.5-1.5B",
+    "memory_type": "neural",
+    "chunk_size": 1024,
+    "n_mem_hidden_mult": 2,
+    "memory_bptt_window": 2,
+    "dtype": "bfloat16",
+    "attn_implementation": "sdpa",
+    "max_seq_length": 8192,
+    "max_new_tokens": 2048,
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 50,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "batch_size": 32,
+    "fallback_to_verify_on_zero_commits": false,
+    "verify": false,
+    "seed": 42,
+    "prompt_template": "; Unoptimized LLVM IR:\n{input_ir}\n; Optimized LLVM IR:\n",
+    "dataset_sha256": "01c706db10d3b3efa7c7fd4a9fb4f4350b7719ef82fb64d4b204dc373da56a94",
+    "padding_side": "left"
+  },
+  "modeling_titans": "/workspace/rerun/modeling_titans.py",
+  "versions": {
+    "torch": "2.8.0.dev20250319+cu128",
+    "transformers": "4.57.6",
+    "pandas": "3.0.5"
+  },
+  "started_utc": "2026-08-04T08:54:50Z",
+  "generation": {
+    "rows_requested": 8746,
+    "rows_skipped_resume": 0,
+    "rows_generated": 8746,
+    "generate_seconds": 11379.2,
+    "wall_seconds": 11384.4,
+    "rows_per_second": 0.769,
+    "batch_size": 32,
+    "did_work": true
+  },
+  "finished_utc": "2026-08-04T12:04:40Z"
+}

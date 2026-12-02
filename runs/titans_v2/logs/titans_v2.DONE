@@ -1,0 +1,5 @@
+arm=titans_v2
+gate_init_bias=-2.0
+memory_lr_mult=10
+train_exit=0
+Tue Aug  4 15:20:58 UTC 2026
